@@ -351,7 +351,7 @@
       "localFallback": {
         "source": "local-audit",
         "version": "v4.7",
-        "license": "Open Source",
+        "license": "GPL-3.0",
         "language": "HTML",
         "pushedAt": "2026-11-20T16:41:26+01:00",
         "stars": null,
@@ -505,7 +505,7 @@
       "localFallback": {
         "source": "local-audit",
         "version": "Local Build",
-        "license": "Open Source",
+        "license": "GPL-3.0",
         "language": "HTML / 3D",
         "pushedAt": null,
         "stars": null,
@@ -647,7 +647,7 @@
       "localFallback": {
         "source": "local-audit",
         "version": "main",
-        "license": "Open Source",
+        "license": "GPL-3.0",
         "language": "JavaScript",
         "pushedAt": null,
         "stars": null,
@@ -780,7 +780,7 @@
       "localFallback": {
         "source": "local-audit",
         "version": "Local Build",
-        "license": "Open Source",
+        "license": "GPL-3.0",
         "language": "HTML / Python",
         "pushedAt": null,
         "stars": null,

@@ -27,19 +27,19 @@
       'a11y.skip': 'Saltar al catálogo',
       'nav.gallery': 'GALERÍA',
       'nav.index': 'ÍNDICE',
+      'nav.about': 'SOBRE MÍ',
       'nav.changelog': 'CHANGELOG',
-      'nav.editVideos': 'Editar Videos',
       'hero.badge': 'CATÁLOGO OPEN-SOURCE',
       'hero.title': 'Todo <em>gratis</em> para tu stream, sin cuotas ni complicaciones.',
       'hero.lead':
         'Overlays y herramientas pensadas para creadores de contenido, streamers y organizadores de torneos que quieren darle a su directo un aspecto profesional en OBS Studio sin gastar un euro.',
       'hero.jumpCatalog': 'Explorar catálogo ↓',
-      'hero.jumpAbout': 'Filosofía ↓',
+      'hero.jumpAbout': 'Sobre mí →',
       'ledger.flagship': 'BUQUE INSIGNIA',
       'ledger.repos': 'REPOS EN GITHUB',
       'ledger.stars': 'ESTRELLAS GITHUB',
-      'ledger.price': 'COSTE & ACCESO',
-      'ledger.priceVal': '100% GRATIS · SIN CUENTAS',
+      'ledger.price': 'LICENCIA & COSTE',
+      'ledger.priceVal': '100% GRATIS · GPL-3.0',
       'strip.p1': '01 / Gratis para siempre',
       'strip.p2': '02 / Ligero para tu PC',
       'strip.p3': '03 / Listo para OBS Studio',
@@ -53,22 +53,31 @@
       'table.push': 'ÚLTIMO PUSH',
       'table.license': 'LICENCIA',
       'table.status': 'ESTADO',
-      'about.kicker': 'SOBRE NORDI5KE · FILOSOFÍA',
-      'about.headline': 'Herramientas honestas para que cualquier directo luzca <em>profesional</em>.',
+      'about.kicker': 'SOBRE MÍ · NORDI5KE (N5K-DEV)',
+      'about.headline': 'Llevo años en <em>Twitch</em> mejorando mi directo, y ahora quiero compartirlo contigo.',
       'about.p1Title': '100% Gratis',
-      'about.p1Body': 'Sin versiones «Pro» capadas, sin suscripciones mensuales ni marcas de agua escondidas.',
+      'about.p1Body': 'Sin versiones «Pro» capadas, sin suscripciones obligatorias ni marcas de agua escondidas.',
       'about.p2Title': 'En tu propio PC',
-      'about.p2Body': 'Todo funciona en tu ordenador y en tu navegador. Tus ajustes y escenas son siempre tuyos, sin depender de servidores externos.',
-      'about.p3Title': 'Código abierto',
-      'about.p3Body': 'Cualquiera puede ver cómo está hecho, adaptarlo a su canal o aportar ideas para mejorarlo.',
+      'about.p2Body': 'Todo funciona en tu ordenador y en tu navegador. Tus ajustes y escenas son siempre tuyos.',
+      'about.p3Title': 'Licencia GPL v3.0',
+      'about.p3Body': 'Código abierto bajo GNU GPL v3.0 para proteger que las herramientas sigan siendo libres para todos.',
       'about.p4Title': 'Ultra ligero',
       'about.p4Body': 'Pensado para consumir casi nada y no quitarte ni un solo FPS mientras juegas o emites en OBS Studio.',
       'about.body1':
-        'Soy Nordi5ke (N5K-dev). Hago overlays y herramientas gratuitas pensadas para streamers, creadores de contenido y organizadores de torneos locales —sobre todo de juegos de lucha— que quieren que su directo se vea cuidado y con personalidad, sin tener que pagar mensualidades ni instalar programas pesados.',
+        'Soy Nordi5ke, creador de contenido y streamer en Twitch. Llevo años encendiendo directo, probando cosas nuevas y mejorando poco a poco mi stream para que se vea más cuidado, más personal y con mejor acabado —especialmente alrededor de los juegos de lucha y los torneos de la comunidad.',
       'about.body2':
-        'La idea detrás de cada proyecto es sencilla: que puedas abrirlo en segundos, añadirlo a OBS Studio sin dolores de cabeza y personalizarlo a tu estilo. Si una de estas herramientas te ayuda a mejorar tu canal o tu torneo de fin de semana, misión cumplida.',
-      'about.kofi': 'Ko-fi (Opcional) ↗',
-      'footer.note': 'Herramientas gratuitas y abiertas para OBS Studio · Actualizado desde GitHub',
+        'Ahora que tengo algo más de tiempo, quería devolver un poco de todo lo que he ido aprendiendo y compartiendo horas: crear overlays, marcadores y herramientas prácticas para cualquier persona que quiera darle un salto de calidad a su directo sin tener que pelearse con programas pesados ni pagar suscripciones.',
+      'about.body3':
+        'Todo lo que ves en esta web lo hago de forma 100% gratuita y bajo licencia abierta GNU GPL v3.0 para que cualquiera pueda usarlo libremente en su canal o en sus torneos. Si alguna herramienta te sirve y te apetece echarme una mano para seguir creando cosas así, apoyar con una suscripción o cualquier donación en Ko-fi es totalmente bienvenido —y si no, con que te ayude en tu stream ya merece muchísimo la pena.',
+      'about.kofiKicker': 'APOYO OPCIONAL · KO-FI',
+      'about.kofiTitle': '¿Te ha servido para tu stream?',
+      'about.kofiText':
+        'Todas mis herramientas son y serán gratuitas. Si quieres ayudarme a seguir dedicando horas a crear nuevos overlays, actualizaciones y mejoras, puedes apoyarme con una suscripción mensual o con la donación que quieras en Ko-fi.',
+      'about.kofiCta': 'Apoyar en Ko-fi (suscripción o donación) ↗',
+      'about.channelsKicker': 'DÓNDE ENCONTRARME',
+      'about.twitchSub': 'Directos, juegos de lucha y pruebas en vivo de nuevos overlays',
+      'about.backToCatalog': '← Ver los 5 proyectos en la galería',
+      'footer.note': 'Licencia GNU GPL v3.0 · Todo gratis para OBS Studio',
       'changelog.kicker': 'FEED EN VIVO · GITHUB',
       'changelog.title': 'Historial de Actualizaciones',
       'editor.kicker': 'CONFIGURADOR LOCAL · ZERO BACKEND',
@@ -145,19 +154,19 @@
       'a11y.skip': 'Skip to catalog',
       'nav.gallery': 'GALLERY',
       'nav.index': 'INDEX',
+      'nav.about': 'ABOUT ME',
       'nav.changelog': 'CHANGELOG',
-      'nav.editVideos': 'Edit Videos',
       'hero.badge': 'OPEN-SOURCE CATALOG',
       'hero.title': 'Everything <em>free</em> for your stream, no subscriptions or clutter.',
       'hero.lead':
         'Overlays and broadcast tools made for content creators, streamers, and local tournament organizers who want their OBS Studio stream to look sharp without spending a dime.',
       'hero.jumpCatalog': 'Explore catalog ↓',
-      'hero.jumpAbout': 'Philosophy ↓',
+      'hero.jumpAbout': 'About me →',
       'ledger.flagship': 'FLAGSHIP SUITE',
       'ledger.repos': 'GITHUB REPOS',
       'ledger.stars': 'GITHUB STARS',
-      'ledger.price': 'COST & ACCESS',
-      'ledger.priceVal': '100% FREE · NO ACCOUNTS',
+      'ledger.price': 'LICENSE & COST',
+      'ledger.priceVal': '100% FREE · GPL-3.0',
       'strip.p1': '01 / Free forever',
       'strip.p2': '02 / Light on your PC',
       'strip.p3': '03 / Ready for OBS Studio',
@@ -171,22 +180,31 @@
       'table.push': 'LAST PUSH',
       'table.license': 'LICENSE',
       'table.status': 'STATUS',
-      'about.kicker': 'ABOUT NORDI5KE · PHILOSOPHY',
-      'about.headline': 'Honest tools so any broadcast can look <em>professional</em>.',
+      'about.kicker': 'ABOUT ME · NORDI5KE (N5K-DEV)',
+      'about.headline': 'Years on <em>Twitch</em> improving my stream — now shared freely with you.',
       'about.p1Title': '100% Free',
-      'about.p1Body': 'No locked "Pro" tiers, no monthly subscriptions, and no hidden watermarks.',
+      'about.p1Body': 'No locked "Pro" tiers, no mandatory subscriptions, and no hidden watermarks.',
       'about.p2Title': 'Runs on your PC',
-      'about.p2Body': 'Everything lives right on your machine and browser. Your setups and scenes stay yours, without relying on outside servers.',
-      'about.p3Title': 'Open Source',
-      'about.p3Body': 'Anyone can see how it works, customize it for their own channel, or share ideas to make it better.',
+      'about.p2Body': 'Everything lives right on your machine and browser. Your setups and scenes stay yours.',
+      'about.p3Title': 'GNU GPL v3.0',
+      'about.p3Body': 'Open-source under GNU GPL v3.0 so these tools stay free and open for everyone.',
       'about.p4Title': 'Featherlight',
       'about.p4Body': 'Designed to barely use any resources so it never steals FPS while you play or stream in OBS Studio.',
       'about.body1':
-        'I am Nordi5ke (N5K-dev). I build free overlays and broadcast tools for streamers, content creators, and local tournament organizers — especially in the fighting game community — who want their stream to look sharp and personal without monthly fees or heavy software.',
+        'I am Nordi5ke, a content creator and Twitch streamer. For years I have been going live, trying new ideas, and gradually improving my stream so it looks cleaner, sharper, and more personal — especially around fighting games and community tournaments.',
       'about.body2':
-        'The goal behind every project is simple: open it in seconds, drop it into OBS Studio without headaches, and make it match your vibe. If one of these tools helps level up your channel or weekend tournament, it has done its job.',
-      'about.kofi': 'Ko-fi (Optional) ↗',
-      'footer.note': 'Free open-source tools for OBS Studio · Synced from GitHub',
+        'Now that I have a bit more free time, I wanted to share some of what I have learned along the way: building overlays, scorebars, and practical tools for anyone who wants to upgrade their broadcast without fighting heavy software or paying monthly fees.',
+      'about.body3':
+        'Everything here is 100% free and open-source under GNU GPL v3.0 so you can use it freely on your channel or events. If something here helped your stream and you would like to help me keep building tools like these, a Ko-fi membership or any one-time tip is always warmly welcomed — and if not, just seeing it help your stream is already awesome.',
+      'about.kofiKicker': 'OPTIONAL SUPPORT · KO-FI',
+      'about.kofiTitle': 'Did this help your stream?',
+      'about.kofiText':
+        'Every tool here is and will stay free. If you would like to help me keep putting hours into new overlays, updates, and improvements, you can support me with a Ko-fi membership or any tip you like.',
+      'about.kofiCta': 'Support on Ko-fi (membership or tip) ↗',
+      'about.channelsKicker': 'WHERE TO FIND ME',
+      'about.twitchSub': 'Live streams, fighting games, and testing new overlays live on air',
+      'about.backToCatalog': '← Browse all 5 projects in the gallery',
+      'footer.note': 'GNU GPL v3.0 License · Everything free for OBS Studio',
       'changelog.kicker': 'LIVE FEED · GITHUB',
       'changelog.title': 'Update Changelog',
       'editor.kicker': 'LOCAL CONFIGURATOR · ZERO BACKEND',
@@ -454,6 +472,13 @@
     metaThemeColor: document.getElementById('metaThemeColor'),
     btnViewGallery: document.getElementById('btnViewGallery'),
     btnViewIndex: document.getElementById('btnViewIndex'),
+    btnViewAbout: document.getElementById('btnViewAbout'),
+    btnHeroCatalog: document.getElementById('btnHeroCatalog'),
+    btnHeroAbout: document.getElementById('btnHeroAbout'),
+    btnFooterAbout: document.getElementById('btnFooterAbout'),
+    btnAboutBackToGallery: document.getElementById('btnAboutBackToGallery'),
+    catalogSection: document.getElementById('catalogSection'),
+    aboutView: document.getElementById('aboutView'),
     btnThemePaper: document.getElementById('btnThemePaper'),
     btnThemeInk: document.getElementById('btnThemeInk'),
     btnLangEs: document.getElementById('btnLangEs'),
@@ -647,19 +672,30 @@
   }
 
   function applyView(nextView) {
-    state.view = nextView === 'index' ? 'index' : 'gallery';
+    state.view = nextView === 'index' || nextView === 'about' ? nextView : 'gallery';
     try { window.localStorage.setItem(STORAGE_KEYS.view, state.view); } catch {}
     const isGallery = state.view === 'gallery';
+    const isIndex = state.view === 'index';
+    const isAbout = state.view === 'about';
+
+    els.catalogSection.classList.toggle('is-hidden', isAbout);
+    els.aboutView.classList.toggle('is-hidden', !isAbout);
     els.galleryView.classList.toggle('is-hidden', !isGallery);
-    els.indexView.classList.toggle('is-hidden', isGallery);
+    els.indexView.classList.toggle('is-hidden', !isIndex);
+
     els.btnViewGallery.classList.toggle('is-active', isGallery);
     els.btnViewGallery.setAttribute('aria-pressed', String(isGallery));
-    els.btnViewIndex.classList.toggle('is-active', !isGallery);
-    els.btnViewIndex.setAttribute('aria-pressed', String(!isGallery));
-    els.catalogViewHeading.textContent = t(isGallery ? 'catalog.galleryTitle' : 'catalog.indexTitle');
-    els.catalogHint.textContent = t(isGallery ? 'catalog.galleryHint' : 'catalog.indexHint');
-    if (isGallery) hideCursorPreview();
-    renderCatalog();
+    els.btnViewIndex.classList.toggle('is-active', isIndex);
+    els.btnViewIndex.setAttribute('aria-pressed', String(isIndex));
+    els.btnViewAbout.classList.toggle('is-active', isAbout);
+    els.btnViewAbout.setAttribute('aria-pressed', String(isAbout));
+
+    if (!isIndex) hideCursorPreview();
+    if (!isAbout) {
+      els.catalogViewHeading.textContent = t(isGallery ? 'catalog.galleryTitle' : 'catalog.indexTitle');
+      els.catalogHint.textContent = t(isGallery ? 'catalog.galleryHint' : 'catalog.indexHint');
+      renderCatalog();
+    }
   }
 
   /* ==========================================================================
@@ -1319,6 +1355,32 @@
   function bindEvents() {
     els.btnViewGallery.addEventListener('click', () => applyView('gallery'));
     els.btnViewIndex.addEventListener('click', () => applyView('index'));
+    els.btnViewAbout.addEventListener('click', () => applyView('about'));
+
+    if (els.btnHeroCatalog) {
+      els.btnHeroCatalog.addEventListener('click', () => {
+        if (state.view === 'about') applyView('gallery');
+        els.catalogSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    }
+    if (els.btnHeroAbout) {
+      els.btnHeroAbout.addEventListener('click', () => {
+        applyView('about');
+        els.aboutView.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    }
+    if (els.btnFooterAbout) {
+      els.btnFooterAbout.addEventListener('click', () => {
+        applyView('about');
+        els.aboutView.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    }
+    if (els.btnAboutBackToGallery) {
+      els.btnAboutBackToGallery.addEventListener('click', () => {
+        applyView('gallery');
+        els.catalogSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    }
 
     els.btnThemePaper.addEventListener('click', () => applyTheme('paper'));
     els.btnThemeInk.addEventListener('click', () => applyTheme('ink'));

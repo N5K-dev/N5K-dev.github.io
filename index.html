@@ -38,6 +38,7 @@
         <div class="seg-control" role="group" aria-label="Vista del catálogo">
           <button type="button" class="seg-btn is-active" id="btnViewGallery" data-view="gallery" aria-pressed="true" data-i18n="nav.gallery">GALERÍA</button>
           <button type="button" class="seg-btn" id="btnViewIndex" data-view="index" aria-pressed="false" data-i18n="nav.index">ÍNDICE</button>
+          <button type="button" class="seg-btn" id="btnViewAbout" data-view="about" aria-pressed="false" data-i18n="nav.about">SOBRE MÍ</button>
         </div>
 
         <!-- Theme Switch -->
@@ -106,8 +107,8 @@
             <span class="ledger-val" id="ledgerStars">★ —</span>
           </div>
           <div class="ledger-row">
-            <span class="ledger-label" data-i18n="ledger.price">COSTE &amp; ACCESO</span>
-            <span class="ledger-val ledger-val--pop" data-i18n="ledger.priceVal">100% GRATIS · SIN CUENTAS</span>
+            <span class="ledger-label" data-i18n="ledger.price">LICENCIA &amp; COSTE</span>
+            <span class="ledger-val ledger-val--pop" data-i18n="ledger.priceVal">100% GRATIS · GPL-3.0</span>
           </div>
         </aside>
       </div>
@@ -119,9 +120,10 @@
           <span data-i18n="strip.p3">03 / Listo para OBS Studio</span>
         </div>
         <div class="hero-quick-links">
-          <a href="#catalogSection" class="text-link" data-i18n="hero.jumpCatalog">Explorar catálogo ↓</a>
-          <a href="#philosophySection" class="text-link" data-i18n="hero.jumpAbout">Filosofía ↓</a>
-          <a href="https://github.com/N5K-dev" target="_blank" rel="noopener noreferrer" class="text-link">GitHub ↗</a>
+          <button type="button" class="text-link" id="btnHeroCatalog" data-i18n="hero.jumpCatalog">Explorar catálogo ↓</button>
+          <button type="button" class="text-link" id="btnHeroAbout" data-i18n="hero.jumpAbout">Sobre mí →</button>
+          <a href="https://www.twitch.tv/nordi5ke" target="_blank" rel="noopener noreferrer" class="text-link">Twitch ↗</a>
+          <a href="https://ko-fi.com/nordi5ke" target="_blank" rel="noopener noreferrer" class="text-link">Ko-fi ↗</a>
         </div>
       </div>
     </section>
@@ -163,39 +165,51 @@
       </div>
     </section>
 
-    <!-- EDITORIAL PHILOSOPHY / ABOUT NORDI5KE -->
-    <section class="philosophy-section" id="philosophySection" aria-labelledby="philosophyHeading">
+    <!-- DEDICATED ABOUT ME TAB VIEW (SOBRE MÍ) -->
+    <section class="about-view is-hidden" id="aboutView" aria-labelledby="aboutHeading">
       <div class="section-bar">
         <div class="section-bar-left">
           <span class="section-index">INFO</span>
-          <h2 class="section-label" data-i18n="about.kicker">SOBRE NORDI5KE · FILOSOFÍA</h2>
+          <h2 class="section-label" data-i18n="about.kicker">SOBRE MÍ · NORDI5KE (N5K-DEV)</h2>
         </div>
         <div class="section-bar-right">
-          <span class="mono-muted">N5K-DEV · MANIFIESTO</span>
+          <span class="mono-muted">TWITCH · OPEN-SOURCE · GPL-3.0</span>
         </div>
       </div>
 
-      <div class="philosophy-grid">
-        <div class="philosophy-lead-col">
-          <h3 id="philosophyHeading" class="philosophy-title" data-i18n-html="about.headline">
-            Herramientas honestas para que cualquier directo luzca <em>profesional</em>.
+      <div class="about-grid">
+        <div class="about-story-col">
+          <h3 id="aboutHeading" class="philosophy-title" data-i18n-html="about.headline">
+            Llevo años en <em>Twitch</em> mejorando mi directo, y ahora quiero compartirlo contigo.
           </h3>
+
+          <div class="about-story-body">
+            <p class="editorial-para" data-i18n="about.body1">
+              Soy Nordi5ke, creador de contenido y streamer en Twitch. Llevo años encendiendo directo, probando cosas nuevas y mejorando poco a poco mi stream para que se vea más cuidado, más personal y con mejor acabado —especialmente alrededor de los juegos de lucha y los torneos de la comunidad.
+            </p>
+            <p class="editorial-para" data-i18n="about.body2">
+              Ahora que tengo algo más de tiempo, quería devolver un poco de todo lo que he ido aprendiendo y compartiendo horas: crear overlays, marcadores y herramientas prácticas para cualquier persona que quiera darle un salto de calidad a su directo sin tener que pelearse con programas pesados ni pagar suscripciones.
+            </p>
+            <p class="editorial-para" data-i18n="about.body3">
+              Todo lo que ves en esta web lo hago de forma 100% gratuita y bajo licencia abierta GNU GPL v3.0 para que cualquiera pueda usarlo libremente en su canal o en sus torneos. Si alguna herramienta te sirve y te apetece echarme una mano para seguir creando cosas así, apoyar con una suscripción o cualquier donación en Ko-fi es totalmente bienvenido —y si no, con que te ayude en tu stream ya merece muchísimo la pena.
+            </p>
+          </div>
 
           <ul class="pillars-grid" aria-label="Principios del proyecto">
             <li class="pillar-item">
               <span class="pillar-num">01</span>
               <strong data-i18n="about.p1Title">100% Gratis</strong>
-              <p data-i18n="about.p1Body">Sin versiones «Pro» capadas, sin suscripciones mensuales ni marcas de agua escondidas.</p>
+              <p data-i18n="about.p1Body">Sin versiones «Pro» capadas, sin suscripciones obligatorias ni marcas de agua escondidas.</p>
             </li>
             <li class="pillar-item">
               <span class="pillar-num">02</span>
               <strong data-i18n="about.p2Title">En tu propio PC</strong>
-              <p data-i18n="about.p2Body">Todo funciona en tu ordenador y en tu navegador. Tus ajustes y escenas son siempre tuyos, sin depender de servidores externos.</p>
+              <p data-i18n="about.p2Body">Todo funciona en tu ordenador y en tu navegador. Tus ajustes y escenas son siempre tuyos.</p>
             </li>
             <li class="pillar-item">
               <span class="pillar-num">03</span>
-              <strong data-i18n="about.p3Title">Código abierto</strong>
-              <p data-i18n="about.p3Body">Cualquiera puede ver cómo está hecho, adaptarlo a su canal o aportar ideas para mejorarlo.</p>
+              <strong data-i18n="about.p3Title">Licencia GPL v3.0</strong>
+              <p data-i18n="about.p3Body">Código abierto bajo GNU GPL v3.0 para proteger que las herramientas sigan siendo libres para todos.</p>
             </li>
             <li class="pillar-item">
               <span class="pillar-num">04</span>
@@ -205,22 +219,41 @@
           </ul>
         </div>
 
-        <div class="philosophy-copy-col">
-          <p class="editorial-para" data-i18n="about.body1">
-            Soy Nordi5ke (N5K-dev). Hago overlays y herramientas gratuitas pensadas para streamers, creadores de contenido y organizadores de torneos locales —sobre todo de juegos de lucha— que quieren que su directo se vea cuidado y con personalidad, sin tener que pagar mensualidades ni instalar programas pesados.
-          </p>
-          <p class="editorial-para" data-i18n="about.body2">
-            La idea detrás de cada proyecto es sencilla: que puedas abrirlo en segundos, añadirlo a OBS Studio sin dolores de cabeza y personalizarlo a tu estilo. Si una de estas herramientas te ayuda a mejorar tu canal o tu torneo de fin de semana, misión cumplida.
-          </p>
-
-          <div class="about-links">
-            <a class="pill-link" href="https://github.com/N5K-dev" target="_blank" rel="noopener noreferrer">GitHub · N5K-dev ↗</a>
-            <a class="pill-link" href="https://x.com/Nordi5ke" target="_blank" rel="noopener noreferrer">X · @Nordi5ke ↗</a>
-            <a class="pill-link" href="https://www.twitch.tv/nordi5ke" target="_blank" rel="noopener noreferrer">Twitch ↗</a>
-            <a class="pill-link" href="https://www.youtube.com/@nordi5ke" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
-            <a class="pill-link pill-link--soft" href="https://ko-fi.com/nordi5ke" target="_blank" rel="noopener noreferrer" data-i18n="about.kofi">Ko-fi (Opcional) ↗</a>
+        <aside class="about-side-col" aria-label="Canales y apoyo en Ko-fi">
+          <!-- Ko-fi Support Card -->
+          <div class="support-card">
+            <span class="mono-tag mono-tag--acid" data-i18n="about.kofiKicker">APOYO OPCIONAL · KO-FI</span>
+            <h4 class="support-card-title" data-i18n="about.kofiTitle">¿Te ha servido para tu stream?</h4>
+            <p class="support-card-text" data-i18n="about.kofiText">
+              Todas mis herramientas son y serán gratuitas. Si quieres ayudarme a seguir dedicando horas a crear nuevos overlays, actualizaciones y mejoras, puedes apoyarme con una suscripción mensual o con la donación que quieras en Ko-fi.
+            </p>
+            <a class="btn-solid support-cta" href="https://ko-fi.com/nordi5ke" target="_blank" rel="noopener noreferrer" data-i18n="about.kofiCta">
+              Apoyar en Ko-fi (suscripción o donación) ↗
+            </a>
           </div>
-        </div>
+
+          <!-- Twitch & Socials Card -->
+          <div class="channels-card">
+            <span class="mono-tag" data-i18n="about.channelsKicker">DÓNDE ENCONTRARME</span>
+            <a class="twitch-feature-link" href="https://www.twitch.tv/nordi5ke" target="_blank" rel="noopener noreferrer">
+              <div>
+                <strong class="twitch-feature-name">Twitch · Nordi5ke</strong>
+                <span class="twitch-feature-sub" data-i18n="about.twitchSub">Directos, juegos de lucha y pruebas en vivo de nuevos overlays</span>
+              </div>
+              <span class="twitch-feature-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <div class="about-links">
+              <a class="pill-link" href="https://www.youtube.com/@nordi5ke" target="_blank" rel="noopener noreferrer">YouTube · @nordi5ke ↗</a>
+              <a class="pill-link" href="https://x.com/Nordi5ke" target="_blank" rel="noopener noreferrer">X · @Nordi5ke ↗</a>
+              <a class="pill-link" href="https://github.com/N5K-dev" target="_blank" rel="noopener noreferrer">GitHub · N5K-dev ↗</a>
+            </div>
+
+            <button type="button" class="btn-outline channels-back-btn" id="btnAboutBackToGallery" data-i18n="about.backToCatalog">
+              ← Ver los 5 proyectos en la galería
+            </button>
+          </div>
+        </aside>
       </div>
     </section>
   </main>
@@ -231,9 +264,13 @@
       <div class="footer-left">
         <span class="footer-brand">NORDI5KE / N5K-DEV</span>
         <span class="mono-sep" aria-hidden="true">·</span>
-        <span class="mono-muted" data-i18n="footer.note">Herramientas gratuitas y abiertas para OBS Studio · Actualizado desde GitHub</span>
+        <span class="mono-muted" data-i18n="footer.note">Licencia GNU GPL v3.0 · Todo gratis para OBS Studio</span>
       </div>
       <div class="footer-right">
+        <button type="button" class="footer-action" id="btnFooterAbout" data-i18n="nav.about">SOBRE MÍ</button>
+        <span class="mono-sep" aria-hidden="true">/</span>
+        <a class="footer-action" href="https://ko-fi.com/nordi5ke" target="_blank" rel="noopener noreferrer">Ko-fi ↗</a>
+        <span class="mono-sep" aria-hidden="true">/</span>
         <button type="button" class="footer-action" id="btnFooterChangelog" data-i18n="nav.changelog">CHANGELOG</button>
         <span class="mono-sep" aria-hidden="true">/</span>
         <a class="footer-action" href="https://github.com/N5K-dev" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
