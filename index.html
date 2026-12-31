@@ -59,9 +59,6 @@
             <span data-i18n="nav.changelog">CHANGELOG</span>
             <span class="util-count" id="changelogCountBadge">0</span>
           </button>
-          <button type="button" class="util-btn util-btn--subtle" id="btnOpenVideoEditor" aria-haspopup="dialog" data-i18n="nav.editVideos">
-            Editar Videos
-          </button>
         </div>
       </nav>
     </div>
@@ -239,8 +236,6 @@
       <div class="footer-right">
         <button type="button" class="footer-action" id="btnFooterChangelog" data-i18n="nav.changelog">CHANGELOG</button>
         <span class="mono-sep" aria-hidden="true">/</span>
-        <button type="button" class="footer-action" id="btnFooterEditor" data-i18n="nav.editVideos">Editar Videos</button>
-        <span class="mono-sep" aria-hidden="true">/</span>
         <a class="footer-action" href="https://github.com/N5K-dev" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </div>
     </div>
@@ -318,46 +313,6 @@
 
       <div class="drawer-content">
         <div class="changelog-list" id="changelogList"></div>
-      </div>
-    </aside>
-  </div>
-
-  <!-- VIDEO & CONFIG EDITOR DRAWER -->
-  <div class="drawer-backdrop is-hidden" id="videoEditorDrawer" role="dialog" aria-modal="true" aria-labelledby="editorTitle">
-    <aside class="drawer-panel drawer-panel--wide">
-      <div class="drawer-head">
-        <div>
-          <span class="mono-tag mono-tag--blue" data-i18n="editor.kicker">CONFIGURADOR LOCAL · ZERO BACKEND</span>
-          <h2 id="editorTitle" class="drawer-title" data-i18n="editor.title">Editar Videos &amp; Enlaces</h2>
-        </div>
-        <button type="button" class="drawer-close" id="btnCloseEditor" aria-label="Cerrar editor">✕</button>
-      </div>
-
-      <div class="editor-intro">
-        <p data-i18n="editor.intro">
-          Pega enlaces de YouTube, MP4/WebM o prueba vídeos locales desde tu PC (sin subir nada). Guarda tus cambios en este navegador o exporta el JSON listo para pegar en <code>data/projects.config.json</code>.
-        </p>
-        <div class="editor-toolbar">
-          <button type="button" class="btn-solid" id="btnEditorSave" data-i18n="editor.save">Guardar cambios</button>
-          <button type="button" class="btn-outline" id="btnEditorExport" data-i18n="editor.export">Exportar JSON</button>
-          <button type="button" class="btn-outline btn-danger-outline" id="btnEditorReset" data-confirm-step="0" data-i18n="editor.reset">Resetear valores</button>
-        </div>
-        <div class="editor-feedback" id="editorFeedback" role="status" aria-live="polite"></div>
-      </div>
-
-      <div class="drawer-content">
-        <div class="editor-items" id="editorItems"></div>
-
-        <div class="editor-export-box is-hidden" id="editorExportBox">
-          <div class="editor-export-head">
-            <span class="mono-tag" data-i18n="editor.exportReady">JSON LISTO PARA data/projects.config.json</span>
-            <div class="editor-export-btns">
-              <button type="button" class="btn-mini" id="btnCopyExportJson" data-i18n="editor.copy">Copiar</button>
-              <button type="button" class="btn-mini" id="btnDownloadExportJson" data-i18n="editor.download">Descargar .json</button>
-            </div>
-          </div>
-          <textarea id="editorExportTextarea" class="editor-json-output" rows="10" readonly aria-label="JSON exportado"></textarea>
-        </div>
       </div>
     </aside>
   </div>

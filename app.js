@@ -459,9 +459,7 @@
     btnLangEs: document.getElementById('btnLangEs'),
     btnLangEn: document.getElementById('btnLangEn'),
     btnOpenChangelog: document.getElementById('btnOpenChangelog'),
-    btnOpenVideoEditor: document.getElementById('btnOpenVideoEditor'),
     btnFooterChangelog: document.getElementById('btnFooterChangelog'),
-    btnFooterEditor: document.getElementById('btnFooterEditor'),
     changelogCountBadge: document.getElementById('changelogCountBadge'),
     heroCountLabel: document.getElementById('heroCountLabel'),
     syncStatusText: document.getElementById('syncStatusText'),
@@ -505,18 +503,6 @@
     btnCloseChangelog: document.getElementById('btnCloseChangelog'),
     changelogFilters: document.getElementById('changelogFilters'),
     changelogList: document.getElementById('changelogList'),
-    // Editor
-    videoEditorDrawer: document.getElementById('videoEditorDrawer'),
-    btnCloseEditor: document.getElementById('btnCloseEditor'),
-    btnEditorSave: document.getElementById('btnEditorSave'),
-    btnEditorExport: document.getElementById('btnEditorExport'),
-    btnEditorReset: document.getElementById('btnEditorReset'),
-    editorFeedback: document.getElementById('editorFeedback'),
-    editorItems: document.getElementById('editorItems'),
-    editorExportBox: document.getElementById('editorExportBox'),
-    editorExportTextarea: document.getElementById('editorExportTextarea'),
-    btnCopyExportJson: document.getElementById('btnCopyExportJson'),
-    btnDownloadExportJson: document.getElementById('btnDownloadExportJson'),
   };
 
   /* ==========================================================================
@@ -1256,131 +1242,10 @@
       .join('');
   }
 
-  /* ==========================================================================
-     VIDEO & CONFIG EDITOR DRAWER (NO ALERT/CONFIRM/PROMPT)
-     ========================================================================== */
-  function openVideoEditor() {
-    hideCursorPreview();
-    renderEditorItems();
-    els.editorExportBox.classList.add('is-hidden');
-    els.editorFeedback.textContent = '';
-    resetConfirmButtonState();
-    els.videoEditorDrawer.classList.remove('is-hidden');
-    document.body.classList.add('has-modal');
-    els.btnCloseEditor.focus();
-  }
-
-  function closeVideoEditor() {
-    els.videoEditorDrawer.classList.add('is-hidden');
-    resetConfirmButtonState();
-    syncBodyModalLock();
-  }
-
-  function resetConfirmButtonState() {
-    if (state.resetConfirmTimer) {
-      window.clearTimeout(state.resetConfirmTimer);
-      state.resetConfirmTimer = null;
-    }
-    els.btnEditorReset.setAttribute('data-confirm-step', '0');
-    els.btnEditorReset.classList.remove('is-confirming');
-    els.btnEditorReset.textContent = t('editor.reset');
-  }
-
-  function renderEditorItems() {
-    const projects = getEffectiveProjects();
-    els.editorItems.innerHTML = projects
-      .map((p) => {
-        const ov = state.overrides[p.id] || {};
-        const valVideo = ov.videoUrl !== undefined ? ov.videoUrl : p.videoUrl || '';
-        const valGh = ov.githubUrl !== undefined ? ov.githubUrl : p.live?.htmlUrl || '';
-        const valStatus = ov.status || p.live?.status || p.status || 'local';
-        const trailer = p.live?.suggestedVideoUrl || p.suggestedVideoUrl || '';
-
-        return `
-          <div class="editor-card" data-editor-card="${escapeHtml(p.id)}">
-            <div class="editor-card-head">
-              <div>
-                <span class="mono-muted">${escapeHtml(p.index)}</span>
-                <span class="editor-card-title"> ${escapeHtml(p.name)}</span>
-              </div>
-              <span class="status-pill ${valStatus === 'live' ? 'status-pill--live' : 'status-pill--local'}">${escapeHtml(valStatus.toUpperCase())}</span>
-            </div>
-
-            <div class="editor-field">
-              <label for="ed-video-${escapeHtml(p.id)}">${escapeHtml(t('videoUrlLabel'))}</label>
-              <input id="ed-video-${escapeHtml(p.id)}" class="editor-input" type="url" data-ed-video="${escapeHtml(p.id)}" value="${escapeHtml(valVideo)}" placeholder="${escapeHtml(t('videoPlaceholder'))}" />
-              <div class="editor-file-row">
-                <label class="btn-mini" style="cursor:pointer;">
-                  ${escapeHtml(t('loadLocalVideo'))}
-                  <input type="file" accept="video/mp4,video/webm,video/ogg,video/*" data-ed-file="${escapeHtml(p.id)}" hidden />
-                </label>
-                ${trailer ? `<button type="button" class="btn-mini" data-ed-trailer="${escapeHtml(p.id)}" data-trailer-url="${escapeHtml(trailer)}">${escapeHtml(t('applyTrailer'))}</button>` : ''}
-                <button type="button" class="btn-mini" data-ed-clear="${escapeHtml(p.id)}">${escapeHtml(t('clearVideo'))}</button>
-                ${p.hasLocalBlob ? `<span class="mono-muted">${escapeHtml(t('localBlobNotice'))}</span>` : ''}
-              </div>
-            </div>
-
-            <div class="editor-row-2">
-              <div class="editor-field">
-                <label for="ed-gh-${escapeHtml(p.id)}">${escapeHtml(t('githubUrlLabel'))}</label>
-                <input id="ed-gh-${escapeHtml(p.id)}" class="editor-input" type="url" data-ed-gh="${escapeHtml(p.id)}" value="${escapeHtml(valGh)}" placeholder="https://github.com/N5K-dev/..." />
-              </div>
-              <div class="editor-field">
-                <label for="ed-status-${escapeHtml(p.id)}">${escapeHtml(t('statusLabel'))}</label>
-                <select id="ed-status-${escapeHtml(p.id)}" class="editor-select" data-ed-status="${escapeHtml(p.id)}">
-                  <option value="live"${valStatus === 'live' ? ' selected' : ''}>${escapeHtml(t('statusOptLive'))}</option>
-                  <option value="local"${valStatus !== 'live' ? ' selected' : ''}>${escapeHtml(t('statusOptLocal'))}</option>
-                </select>
-              </div>
-            </div>
-          </div>
-        `;
-      })
-      .join('');
-  }
-
-  function collectEditorOverrides() {
-    const next = {};
-    els.editorItems.querySelectorAll('[data-editor-card]').forEach((card) => {
-      const id = card.getAttribute('data-editor-card');
-      const videoUrl = (card.querySelector('[data-ed-video]')?.value || '').trim();
-      const githubUrl = (card.querySelector('[data-ed-gh]')?.value || '').trim();
-      const status = card.querySelector('[data-ed-status]')?.value || 'local';
-      next[id] = { videoUrl, githubUrl, status };
-    });
-    return next;
-  }
-
-  function buildExportConfigJson() {
-    const projects = getEffectiveProjects();
-    const exportObj = {
-      site: state.data?.site || {},
-      projects: projects.map((p) => ({
-        id: p.id,
-        index: p.index,
-        name: p.name,
-        formerName: p.formerName || null,
-        featured: Boolean(p.featured),
-        owner: p.effectiveOwner || 'N5K-dev',
-        repo: p.effectiveRepo || null,
-        branch: p.branch || 'main',
-        sourceType: p.effectiveRepo && p.effectiveStatus === 'live' ? 'github' : 'local',
-        status: p.effectiveStatus,
-        metricsParser: p.metricsParser || 'generic-readme',
-        accent: p.accent,
-        videoUrl: p.hasLocalBlob ? '' : p.effectiveVideo || '',
-        suggestedVideoUrl: p.suggestedVideoUrl || p.live?.suggestedVideoUrl || '',
-        media: p.media || [],
-      })),
-    };
-    return JSON.stringify(exportObj, null, 2);
-  }
-
   function syncBodyModalLock() {
     const anyOpen =
       !els.lightboxModal.classList.contains('is-hidden') ||
-      !els.changelogDrawer.classList.contains('is-hidden') ||
-      !els.videoEditorDrawer.classList.contains('is-hidden');
+      !els.changelogDrawer.classList.contains('is-hidden');
     document.body.classList.toggle('has-modal', anyOpen);
   }
 
@@ -1466,7 +1331,6 @@
       renderCatalog();
       if (state.lightboxIndex >= 0) renderLightbox();
       if (!els.changelogDrawer.classList.contains('is-hidden')) renderChangelog();
-      if (!els.videoEditorDrawer.classList.contains('is-hidden')) renderEditorItems();
     };
     els.btnLangEs.addEventListener('click', () => setLang('es'));
     els.btnLangEn.addEventListener('click', () => setLang('en'));
@@ -1553,125 +1417,11 @@
       renderChangelog();
     });
 
-    // Editor drawer controls
-    els.btnOpenVideoEditor.addEventListener('click', openVideoEditor);
-    els.btnFooterEditor.addEventListener('click', openVideoEditor);
-    els.btnCloseEditor.addEventListener('click', closeVideoEditor);
-    els.videoEditorDrawer.addEventListener('click', (e) => {
-      if (e.target === els.videoEditorDrawer) closeVideoEditor();
-    });
-
-    els.editorItems.addEventListener('change', (e) => {
-      const fileInput = e.target.closest('[data-ed-file]');
-      if (!fileInput || !fileInput.files || !fileInput.files[0]) return;
-      const pid = fileInput.getAttribute('data-ed-file');
-      if (state.sessionBlobs[pid]) URL.revokeObjectURL(state.sessionBlobs[pid]);
-      state.sessionBlobs[pid] = URL.createObjectURL(fileInput.files[0]);
-      state.activeSlideByProject[pid] = 0;
-      renderEditorItems();
-      renderCatalog();
-      els.editorFeedback.textContent = `${t('localBlobNotice')} (${fileInput.files[0].name})`;
-    });
-
-    els.editorItems.addEventListener('click', (e) => {
-      const trailerBtn = e.target.closest('[data-ed-trailer]');
-      if (trailerBtn) {
-        const pid = trailerBtn.getAttribute('data-ed-trailer');
-        const url = trailerBtn.getAttribute('data-trailer-url');
-        const input = els.editorItems.querySelector(`[data-ed-video="${CSS.escape(pid)}"]`);
-        if (input) input.value = url;
-        return;
-      }
-      const clearBtn = e.target.closest('[data-ed-clear]');
-      if (clearBtn) {
-        const pid = clearBtn.getAttribute('data-ed-clear');
-        if (state.sessionBlobs[pid]) {
-          URL.revokeObjectURL(state.sessionBlobs[pid]);
-          delete state.sessionBlobs[pid];
-        }
-        const input = els.editorItems.querySelector(`[data-ed-video="${CSS.escape(pid)}"]`);
-        if (input) input.value = '';
-        state.overrides = collectEditorOverrides();
-        state.activeSlideByProject[pid] = 0;
-        saveStorageJson(STORAGE_KEYS.overrides, state.overrides);
-        renderEditorItems();
-        renderCatalog();
-      }
-    });
-
-    els.btnEditorSave.addEventListener('click', () => {
-      state.overrides = collectEditorOverrides();
-      Object.keys(state.overrides).forEach((pid) => {
-        if (state.overrides[pid].videoUrl) state.activeSlideByProject[pid] = 0;
-      });
-      saveStorageJson(STORAGE_KEYS.overrides, state.overrides);
-      renderHeroSummary();
-      renderCatalog();
-      renderEditorItems();
-      els.editorFeedback.textContent = t('savedMsg');
-    });
-
-    els.btnEditorExport.addEventListener('click', () => {
-      state.overrides = collectEditorOverrides();
-      saveStorageJson(STORAGE_KEYS.overrides, state.overrides);
-      els.editorExportTextarea.value = buildExportConfigJson();
-      els.editorExportBox.classList.remove('is-hidden');
-      els.editorFeedback.textContent = t('exportedMsg');
-      els.editorExportBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    });
-
-    // Inline 2-click Reset confirmation (NO window.confirm)
-    els.btnEditorReset.addEventListener('click', () => {
-      const step = els.btnEditorReset.getAttribute('data-confirm-step');
-      if (step !== '1') {
-        els.btnEditorReset.setAttribute('data-confirm-step', '1');
-        els.btnEditorReset.classList.add('is-confirming');
-        els.btnEditorReset.textContent = t('editor.resetConfirm');
-        state.resetConfirmTimer = window.setTimeout(resetConfirmButtonState, 5000);
-        return;
-      }
-      resetConfirmButtonState();
-      Object.values(state.sessionBlobs).forEach((b) => URL.revokeObjectURL(b));
-      state.sessionBlobs = {};
-      state.overrides = {};
-      state.activeSlideByProject = {};
-      try { window.localStorage.removeItem(STORAGE_KEYS.overrides); } catch {}
-      els.editorExportBox.classList.add('is-hidden');
-      renderHeroSummary();
-      renderCatalog();
-      renderEditorItems();
-      els.editorFeedback.textContent = t('resetDoneMsg');
-    });
-
-    els.btnCopyExportJson.addEventListener('click', async () => {
-      const text = els.editorExportTextarea.value;
-      try {
-        await navigator.clipboard.writeText(text);
-        els.editorFeedback.textContent = t('copiedMsg');
-      } catch {
-        els.editorExportTextarea.select();
-        els.editorFeedback.textContent = t('copyFailMsg');
-      }
-    });
-
-    els.btnDownloadExportJson.addEventListener('click', () => {
-      const blob = new Blob([els.editorExportTextarea.value], { type: 'application/json' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = 'projects.config.json';
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      setTimeout(() => URL.revokeObjectURL(url), 1000);
-    });
-
     // Global Keyboard shortcuts (Esc / Left / Right / Shift+Left / Shift+Right)
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
         if (!els.lightboxModal.classList.contains('is-hidden')) { closeLightbox(); return; }
         if (!els.changelogDrawer.classList.contains('is-hidden')) { closeChangelog(); return; }
-        if (!els.videoEditorDrawer.classList.contains('is-hidden')) { closeVideoEditor(); return; }
       }
       if (!els.lightboxModal.classList.contains('is-hidden')) {
         if (e.key === 'ArrowLeft') {
