@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T01:25:21.821Z",
+  "generatedAt": "2026-12-31T01:28:11.854Z",
   "site": {
     "brand": "NORDI5KE",
     "handle": "N5K-dev",
@@ -563,10 +563,10 @@
         "stars": 3,
         "forks": 0,
         "openIssues": 0,
-        "pushedAt": "2026-11-20T15:41:29Z",
+        "pushedAt": "2026-12-31T01:28:11Z",
         "topics": [],
         "htmlUrl": "https://github.com/N5K-dev/RetroControllerOverlay",
-        "downloadUrl": "https://github.com/N5K-dev/RetroControllerOverlay",
+        "downloadUrl": "https://github.com/N5K-dev/RetroControllerOverlay/releases/tag/v4.7",
         "lastCommit": {
           "sha": "57f695f",
           "date": "2026-11-20T15:41:26Z",
@@ -607,12 +607,38 @@
         ],
         "latestRelease": {
           "tag": "v4.7",
-          "name": "v4.7 — Estudio modular, historial y sonidos reales",
-          "publishedAt": "2026-11-20T16:26:23+01:00",
-          "url": "https://github.com/N5K-dev/RetroControllerOverlay/commit/1295e50",
-          "notes": "Selector modular de mandos y palancas, historial estilo entrenamiento con 6 diseños, idioma español/inglés y pack de sonidos táctiles reales integrado."
+          "name": "Retro Controller Overlay v4.7 — Modular FGC Studio & Real MP3 Audio",
+          "publishedAt": "2026-12-31T01:28:12Z",
+          "url": "https://github.com/N5K-dev/RetroControllerOverlay/releases/tag/v4.7",
+          "prerelease": false,
+          "notes": "🎮 Retro Controller Overlay v4.7 — Lanzamiento Oficial Overlay de mando pixel-art en un único archivo index.html con respuesta a 250 Hz, estudio modular FGC, historial de inputs exacto a 60 FPS, detector de Just-Frames para Tekken y 11 motores de sonido (con pack real táctil MP3 a 32 kHz integrado)…",
+          "assets": [
+            {
+              "name": "RetroControllerOverlay-v4.7.zip",
+              "size": 134860,
+              "downloads": 0,
+              "url": "https://github.com/N5K-dev/RetroControllerOverlay/releases/download/v4.7/RetroControllerOverlay-v4.7.zip"
+            }
+          ]
         },
-        "releases": [],
+        "releases": [
+          {
+            "tag": "v4.7",
+            "name": "Retro Controller Overlay v4.7 — Modular FGC Studio & Real MP3 Audio",
+            "publishedAt": "2026-12-31T01:28:12Z",
+            "url": "https://github.com/N5K-dev/RetroControllerOverlay/releases/tag/v4.7",
+            "prerelease": false,
+            "notes": "🎮 Retro Controller Overlay v4.7 — Lanzamiento Oficial Overlay de mando pixel-art en un único archivo index.html con respuesta a 250 Hz, estudio modular FGC, historial de inputs exacto a 60 FPS, detector de Just-Frames para Tekken y 11 motores de sonido (con pack real táctil MP3 a 32 kHz integrado)…",
+            "assets": [
+              {
+                "name": "RetroControllerOverlay-v4.7.zip",
+                "size": 134860,
+                "downloads": 0,
+                "url": "https://github.com/N5K-dev/RetroControllerOverlay/releases/download/v4.7/RetroControllerOverlay-v4.7.zip"
+              }
+            ]
+          }
+        ],
         "metrics": [
           {
             "key": "pollingHz",
@@ -791,7 +817,7 @@
         "stars": 0,
         "forks": 0,
         "openIssues": 0,
-        "pushedAt": "2026-12-31T01:09:08Z",
+        "pushedAt": "2026-12-31T01:25:30Z",
         "topics": [
           "controller-overlay",
           "obs-overlay",
@@ -804,12 +830,18 @@
         "htmlUrl": "https://github.com/N5K-dev/polypad-3d",
         "downloadUrl": "https://github.com/N5K-dev/polypad-3d/releases/tag/v1.0.0",
         "lastCommit": {
-          "sha": "3343b40",
-          "date": "2026-12-31T01:08:46Z",
-          "message": "feat: initial public release of PolyPad 3D (PS1-PS5 WebGL2 controller overlay)",
-          "url": "https://github.com/N5K-dev/polypad-3d/commit/3343b40cd3a0181b45cbb059dafce1aa62ec6c20"
+          "sha": "4512acd",
+          "date": "2026-12-31T01:25:22Z",
+          "message": "chore(media): refresh clean PolyPad 3D screenshots including PSP-3000 & Emerald Clear",
+          "url": "https://github.com/N5K-dev/polypad-3d/commit/4512acd6d48b72e93aa1c55d8e98abc5540f5188"
         },
         "recentCommits": [
+          {
+            "sha": "4512acd",
+            "date": "2026-12-31T01:25:22Z",
+            "message": "chore(media): refresh clean PolyPad 3D screenshots including PSP-3000 & Emerald Clear",
+            "url": "https://github.com/N5K-dev/polypad-3d/commit/4512acd6d48b72e93aa1c55d8e98abc5540f5188"
+          },
           {
             "sha": "3343b40",
             "date": "2026-12-31T01:08:46Z",
@@ -1308,6 +1340,32 @@
     }
   ],
   "activityFeed": [
+    {
+      "id": "retro-controller-overlay-rel-v4.7",
+      "projectId": "retro-controller-overlay",
+      "projectIndex": "02",
+      "projectName": "Retro Controller Overlay",
+      "type": "release",
+      "tag": "v4.7",
+      "title": "Retro Controller Overlay v4.7 — Modular FGC Studio & Real MP3 Audio",
+      "summary": "🎮 Retro Controller Overlay v4.7 — Lanzamiento Oficial Overlay de mando pixel-art en un único archivo index.html con respuesta a 250 Hz, estudio modular FGC, historial de inputs exacto a 60 FPS, detector de Just-Frames para Tekken y 11 motores de sonido (con pack real táctil MP3 a 32 kHz integrado)…",
+      "date": "2026-12-31T01:28:12Z",
+      "url": "https://github.com/N5K-dev/RetroControllerOverlay/releases/tag/v4.7",
+      "source": "github"
+    },
+    {
+      "id": "polypad-3d-commit-4512acd",
+      "projectId": "polypad-3d",
+      "projectIndex": "03",
+      "projectName": "PolyPad 3D",
+      "type": "commit",
+      "sha": "4512acd",
+      "title": "chore(media): refresh clean PolyPad 3D screenshots including PSP-3000 & Emerald Clear",
+      "summary": "",
+      "date": "2026-12-31T01:25:22Z",
+      "url": "https://github.com/N5K-dev/polypad-3d/commit/4512acd6d48b72e93aa1c55d8e98abc5540f5188",
+      "source": "github"
+    },
     {
       "id": "keyradar-rel-v1.0.0",
       "projectId": "keyradar",
