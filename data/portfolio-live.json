@@ -1,0 +1,1563 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-31T01:10:21.740Z",
+  "site": {
+    "brand": "NORDI5KE",
+    "handle": "N5K-dev",
+    "githubProfileUrl": "https://github.com/N5K-dev",
+    "portfolioOwner": "N5K-dev",
+    "portfolioRepo": "N5K-dev.github.io",
+    "defaultLang": "es",
+    "defaultTheme": "paper",
+    "socials": {
+      "github": "https://github.com/N5K-dev",
+      "x": "https://x.com/Nordi5ke",
+      "youtube": "https://www.youtube.com/@nordi5ke",
+      "twitch": "https://www.twitch.tv/nordi5ke",
+      "kofi": "https://ko-fi.com/nordi5ke"
+    }
+  },
+  "summary": {
+    "totalProjects": 5,
+    "liveRepos": 5,
+    "localProjects": 0,
+    "flagshipVersion": "v3.4.8",
+    "totalStars": 26
+  },
+  "projects": [
+    {
+      "id": "fgc-open-scorebars",
+      "index": "01",
+      "name": "FGC Open Scorebars",
+      "formerName": null,
+      "featured": true,
+      "owner": "N5K-dev",
+      "repo": "fgc-open-scorebars",
+      "branch": "main",
+      "sourceType": "github",
+      "status": "live",
+      "metricsParser": "fgc-open-scorebars",
+      "accent": "#CEFF1A",
+      "videoUrl": "",
+      "suggestedVideoUrl": "",
+      "media": [
+        {
+          "src": "./assets/media/fgc-open-scorebars/showcase-hero.gif",
+          "kind": "gif",
+          "tag": "SHOWCASE",
+          "caption": {
+            "es": "Vista general en directo: marcadores, pantallas VS, brackets y resultados Top 8",
+            "en": "Live broadcast overview: scorebars, VS screens, live brackets & Top 8 graphics"
+          }
+        },
+        {
+          "src": "./assets/media/fgc-open-scorebars/scorebar-tekken8-native.jpg",
+          "kind": "image",
+          "tag": "SCOREBAR",
+          "caption": {
+            "es": "Marcador para Tekken 8 que encaja justo sobre las barras de vida sin tapar nada",
+            "en": "Tekken 8 scorebar tailored to fit cleanly above health bars without blocking the action"
+          }
+        },
+        {
+          "src": "./assets/media/fgc-open-scorebars/scorebar-tekken8-twt.jpg",
+          "kind": "image",
+          "tag": "SCOREBAR",
+          "caption": {
+            "es": "Estilo torneo con banderas difuminadas que cambian al instante al elegir país o región",
+            "en": "Tournament blade style with smooth flag fades that update the moment you pick a player"
+          }
+        },
+        {
+          "src": "./assets/media/fgc-open-scorebars/scorebar-sf6-drive.jpg",
+          "kind": "image",
+          "tag": "SCOREBAR",
+          "caption": {
+            "es": "Marcador pensado para Street Fighter 6, adaptado a la barra superior del juego",
+            "en": "Scorebar built specifically for Street Fighter 6, aligned cleanly with its top interface"
+          }
+        },
+        {
+          "src": "./assets/media/fgc-open-scorebars/scorebar-sf6-white.jpg",
+          "kind": "image",
+          "tag": "SCOREBAR",
+          "caption": {
+            "es": "Versión clara y limpia para Street Fighter 6, muy fácil de leer en directo",
+            "en": "Clean white broadcast look for Street Fighter 6, super easy to read on stream"
+          }
+        },
+        {
+          "src": "./assets/media/fgc-open-scorebars/demo-scorebars.gif",
+          "kind": "gif",
+          "tag": "EN VIVO",
+          "caption": {
+            "es": "Cambia de diseño de marcador sobre la marcha en OBS sin cortar la emisión",
+            "en": "Switch scorebar styles live in OBS with smooth transitions and zero stream flicker"
+          }
+        },
+        {
+          "src": "./assets/media/fgc-open-scorebars/vs-splash-mishima.jpg",
+          "kind": "image",
+          "tag": "VS SPLASH",
+          "caption": {
+            "es": "Pantalla de enfrentamiento VS con efecto eléctrico, banderas y logo de tu torneo",
+            "en": "VS matchup screen with electric divider, player flags, and your own event logo"
+          }
+        },
+        {
+          "src": "./assets/media/fgc-open-scorebars/vs-splash-clash.jpg",
+          "kind": "image",
+          "tag": "VS SPLASH",
+          "caption": {
+            "es": "Pantalla VS para Tekken 8 donde puedes mover y ajustar cada personaje con el ratón",
+            "en": "Tekken 8 VS screen where you can drag and frame each character right with your mouse"
+          }
+        },
+        {
+          "src": "./assets/media/fgc-open-scorebars/vs-splash-arcade.jpg",
+          "kind": "image",
+          "tag": "VS SPLASH",
+          "caption": {
+            "es": "Estilo Arcade Pop en amarillo y negro para darle un toque llamativo al siguiente combate",
+            "en": "Bold yellow-and-black Arcade Pop look to hype up the next match on stream"
+          }
+        },
+        {
+          "src": "./assets/media/fgc-open-scorebars/demo-vs-splash.gif",
+          "kind": "gif",
+          "tag": "EN VIVO",
+          "caption": {
+            "es": "Pantallas VS 1v1, tabla de cruces y retratos de más de 180 juegos de lucha listos para usar",
+            "en": "1v1 VS screens, matchup boards, and character art for 180+ fighting games ready to go"
+          }
+        },
+        {
+          "src": "./assets/media/fgc-open-scorebars/top8-evo-gold.jpg",
+          "kind": "image",
+          "tag": "TOP 8",
+          "caption": {
+            "es": "Gráfico de Top 8 estilo gran torneo listo para guardar como imagen y subir a redes",
+            "en": "Major-style Top 8 graphic ready to save as an image and post straight to socials"
+          }
+        },
+        {
+          "src": "./assets/media/fgc-open-scorebars/top3-podium.jpg",
+          "kind": "image",
+          "tag": "PODIUM",
+          "caption": {
+            "es": "Podio Top 3 con medallas, banderas y usuarios de redes de cada jugador",
+            "en": "Top 3 podium showcase with medals, flags, and each player's social handle"
+          }
+        },
+        {
+          "src": "./assets/media/fgc-open-scorebars/top8-ladder.jpg",
+          "kind": "image",
+          "tag": "TOP 8",
+          "caption": {
+            "es": "Top 8 con el campeón en grande y el resto de clasificados ordenados a la derecha",
+            "en": "Top 8 layout spotlighting the champion alongside a clean 8-player results ladder"
+          }
+        },
+        {
+          "src": "./assets/media/fgc-open-scorebars/demo-top8-results.gif",
+          "kind": "gif",
+          "tag": "EN VIVO",
+          "caption": {
+            "es": "Tarjetas de resultados Top 8 / Top 12 y brackets que se actualizan solos durante el torneo",
+            "en": "Top 8 / Top 12 result cards and tournament brackets that update live as matches finish"
+          }
+        }
+      ],
+      "category": {
+        "es": "Marcadores y gráficos para torneos · OBS Studio",
+        "en": "Tournament broadcast graphics · OBS Studio"
+      },
+      "tagline": {
+        "es": "Todo lo necesario para emitir un torneo de juegos de lucha con acabado profesional y totalmente gratis.",
+        "en": "Everything you need to give a fighting game tournament a pro broadcast look for free."
+      },
+      "description": {
+        "es": "Todo lo que necesitas para montar la retransmisión de un torneo de juegos de lucha desde casa o en un local: marcadores hechos a medida para cada juego, pantallas de enfrentamiento VS, brackets en directo y resultados Top 8 listos para compartir. Funciona en tu propio PC, sin cuentas ni suscripciones, y se conecta con Start.gg, Challonge y Parry.gg para ahorrarte trabajo en directo.",
+        "en": "Everything you need to run a fighting game tournament broadcast from home or a local venue: game-fitted scorebars, VS matchup screens, live brackets, and share-ready Top 8 graphics. Runs straight on your PC with no accounts or subscriptions, and syncs with Start.gg, Challonge, and Parry.gg so you spend less time typing mid-stream."
+      },
+      "highlights": {
+        "es": [
+          "Diseña tus propios marcadores visualmente o importa tus diseños desde Photoshop en un clic",
+          "Trae combates, jugadores y resultados directamente desde Start.gg, Challonge o Parry.gg",
+          "Guarda los resultados Top 8 como imagen lista para redes (horizontal, vertical o cuadrado)",
+          "Incluye panel compacto para acoplar dentro de OBS o manejar los puntos desde el móvil"
+        ],
+        "en": [
+          "Create your own custom scorebars visually or import your artwork straight from Photoshop",
+          "Pull live matches, players, and standings directly from Start.gg, Challonge, or Parry.gg",
+          "Save Top 8 results as clean images ready for socials (landscape, portrait, or square)",
+          "Includes a compact panel you can dock inside OBS or control right from your phone"
+        ]
+      },
+      "stack": [
+        "OBS Studio",
+        "Start.gg / Challonge / Parry.gg",
+        "Local-First",
+        "Open Source"
+      ],
+      "live": {
+        "source": "github",
+        "synced": true,
+        "status": "live",
+        "version": "v3.4.8",
+        "license": "GPL-3.0",
+        "language": "JavaScript",
+        "stars": 23,
+        "forks": 4,
+        "openIssues": 2,
+        "pushedAt": "2026-12-30T23:14:34Z",
+        "topics": [
+          "broadcast-overlay",
+          "challonge",
+          "esports",
+          "fgc",
+          "nodejs",
+          "obs-overlay",
+          "scorebar",
+          "start-gg",
+          "tekken-8",
+          "zero-dependencies"
+        ],
+        "htmlUrl": "https://github.com/N5K-dev/fgc-open-scorebars",
+        "downloadUrl": "https://github.com/N5K-dev/fgc-open-scorebars/releases/tag/v3.4.8",
+        "lastCommit": {
+          "sha": "9fbe02f",
+          "date": "2026-12-30T23:14:25Z",
+          "message": "Release v3.4.8: Minor fixes and VS Splash stability",
+          "url": "https://github.com/N5K-dev/fgc-open-scorebars/commit/9fbe02f54373b64a5415e894d9e6a3a2bcd04da8"
+        },
+        "recentCommits": [
+          {
+            "sha": "9fbe02f",
+            "date": "2026-12-30T23:14:25Z",
+            "message": "Release v3.4.8: Minor fixes and VS Splash stability",
+            "url": "https://github.com/N5K-dev/fgc-open-scorebars/commit/9fbe02f54373b64a5415e894d9e6a3a2bcd04da8"
+          },
+          {
+            "sha": "15ea22e",
+            "date": "2026-12-27T15:54:06Z",
+            "message": "Release v3.4.7: Unified Flag Studio, Cross-Workspace Sync, Typography & Stability",
+            "url": "https://github.com/N5K-dev/fgc-open-scorebars/commit/15ea22ed4eead8679f88efe70b817bae69ed81d2"
+          },
+          {
+            "sha": "bd8148d",
+            "date": "2026-12-23T22:22:19Z",
+            "message": "Release v3.4.6: Minor fixes and improvements",
+            "url": "https://github.com/N5K-dev/fgc-open-scorebars/commit/bd8148d33ae5e16a6c9667b90eed5268b43f7d9a"
+          },
+          {
+            "sha": "2684c5e",
+            "date": "2026-12-22T15:14:14Z",
+            "message": "Release v3.4.5: VS History Pro Studio, VS Carousel, Smart Pack Link, Bar Geometry & 4 New Avatar HUDs",
+            "url": "https://github.com/N5K-dev/fgc-open-scorebars/commit/2684c5e3cd37b4ebdfa154053adc9cc88ea1fc88"
+          },
+          {
+            "sha": "485f850",
+            "date": "2026-12-21T13:09:57Z",
+            "message": "Release v3.4.1: Brackets Carousel, Flag <-> Team Logo, 7 Full Languages (incl. PT-PT) & v3.1-v3.4 Upgrade",
+            "url": "https://github.com/N5K-dev/fgc-open-scorebars/commit/485f8501d35bef616eb2f167e5ee317c435cb2a3"
+          }
+        ],
+        "latestRelease": {
+          "tag": "v3.4.8",
+          "name": "v3.4.8 — Minor Fixes & Stability",
+          "publishedAt": "2026-12-30T23:15:08Z",
+          "url": "https://github.com/N5K-dev/fgc-open-scorebars/releases/tag/v3.4.8",
+          "prerelease": false,
+          "notes": "🇬🇧 English Minor Fixes & Stability Fixed minor visual alignment and render-centering edge cases between the Control Panel preview and live OBS output. Improved smooth real-time dragging for all VS Splash elements and general stability. 🇪🇸 Español Corrección de Fallos Menores y Estabilidad Corre…",
+          "assets": [
+            {
+              "name": "FGC-Open-Scorebars-v3.4.8.zip",
+              "size": 25224799,
+              "downloads": 1,
+              "url": "https://github.com/N5K-dev/fgc-open-scorebars/releases/download/v3.4.8/FGC-Open-Scorebars-v3.4.8.zip"
+            }
+          ]
+        },
+        "releases": [
+          {
+            "tag": "v3.4.8",
+            "name": "v3.4.8 — Minor Fixes & Stability",
+            "publishedAt": "2026-12-30T23:15:08Z",
+            "url": "https://github.com/N5K-dev/fgc-open-scorebars/releases/tag/v3.4.8",
+            "prerelease": false,
+            "notes": "🇬🇧 English Minor Fixes & Stability Fixed minor visual alignment and render-centering edge cases between the Control Panel preview and live OBS output. Improved smooth real-time dragging for all VS Splash elements and general stability. 🇪🇸 Español Corrección de Fallos Menores y Estabilidad Corre…",
+            "assets": [
+              {
+                "name": "FGC-Open-Scorebars-v3.4.8.zip",
+                "size": 25224799,
+                "downloads": 1,
+                "url": "https://github.com/N5K-dev/fgc-open-scorebars/releases/download/v3.4.8/FGC-Open-Scorebars-v3.4.8.zip"
+              }
+            ]
+          },
+          {
+            "tag": "v3.4.7",
+            "name": "v3.4.7 — Flag Studio, Sync Fixes & Stability",
+            "publishedAt": "2026-12-27T15:54:14Z",
+            "url": "https://github.com/N5K-dev/fgc-open-scorebars/releases/tag/v3.4.7",
+            "prerelease": false,
+            "notes": "🇬🇧 What's New in v3.4.7 Unified Flag Studio (All Presets + Custom Overlays): Full control over flag scale, width, height, X/Y offset, corner radius, independent slant, and distortion-free fade-in/fade-out across all 100+ presets, Smash, and Custom Overlays. Cross-Workspace Sync Fixes: Resolved re…",
+            "assets": [
+              {
+                "name": "FGC-Open-Scorebars-v3.4.7.zip",
+                "size": 25220273,
+                "downloads": 14,
+                "url": "https://github.com/N5K-dev/fgc-open-scorebars/releases/download/v3.4.7/FGC-Open-Scorebars-v3.4.7.zip"
+              }
+            ]
+          },
+          {
+            "tag": "v3.4.6",
+            "name": "v3.4.6 — Minor Fixes & Improvements",
+            "publishedAt": "2026-12-23T22:22:35Z",
+            "url": "https://github.com/N5K-dev/fgc-open-scorebars/releases/tag/v3.4.6",
+            "prerelease": false,
+            "notes": "🇬🇧 What's New in v3.4.6 Minor fixes and general stability improvements across character assets, Results, and Scorebars. 🇪🇸 Novedades en v3.4.6 Correcciones menores y mejoras generales de estabilidad en carga de assets, Resultados y Marcadores.",
+            "assets": [
+              {
+                "name": "FGC-Open-Scorebars-v3.4.6.zip",
+                "size": 25141387,
+                "downloads": 17,
+                "url": "https://github.com/N5K-dev/fgc-open-scorebars/releases/download/v3.4.6/FGC-Open-Scorebars-v3.4.6.zip"
+              }
+            ]
+          },
+          {
+            "tag": "v3.4.5",
+            "name": "v3.4.5 — VS History Pro Studio, Smart Pack Link, Bar Geometry & 4 New Avatar HUDs",
+            "publishedAt": "2026-12-22T15:14:24Z",
+            "url": "https://github.com/N5K-dev/fgc-open-scorebars/releases/tag/v3.4.5",
+            "prerelease": false,
+            "notes": "🇬🇧 What's New in v3.4.5 VS History Pro Studio (?mode=history) & Autonomous VS Carousel: All 48 VS designs adapted across 12 unique structural archetypes, WYSIWYG drag/zoom, preview-only safe guides, and automatic OBS slide rotation. Smart Design ↔ Character Pack Linking: Selecting a game's Scoreb…",
+            "assets": [
+              {
+                "name": "FGC-Open-Scorebars-v3.4.5.zip",
+                "size": 25137049,
+                "downloads": 8,
+                "url": "https://github.com/N5K-dev/fgc-open-scorebars/releases/download/v3.4.5/FGC-Open-Scorebars-v3.4.5.zip"
+              }
+            ]
+          },
+          {
+            "tag": "v3.4.1",
+            "name": "v3.4.1 — Brackets Carousel, Flag ↔ Team Logo & 7 Full Languages",
+            "publishedAt": "2026-12-21T13:10:11Z",
+            "url": "https://github.com/N5K-dev/fgc-open-scorebars/releases/tag/v3.4.1",
+            "prerelease": false,
+            "notes": "FGC Open Scorebars v3.4.1 Major broadcast & localization upgrade bringing the Autonomous Brackets Presentation Carousel, Live Flag ↔ Team/Sponsor Logo Alternation with framing controls, 7 Full Languages (adding European Portuguese — Português PT alongside English, Español, 日本語, Deutsch, Français, a…",
+            "assets": [
+              {
+                "name": "FGC-Open-Scorebars-v3.4.1.zip",
+                "size": 24985913,
+                "downloads": 14,
+                "url": "https://github.com/N5K-dev/fgc-open-scorebars/releases/download/v3.4.1/FGC-Open-Scorebars-v3.4.1.zip"
+              }
+            ]
+          }
+        ],
+        "metrics": [
+          {
+            "key": "scorebars",
+            "value": 108,
+            "label": {
+              "es": "Marcadores",
+              "en": "Scorebars"
+            }
+          },
+          {
+            "key": "vsDesigns",
+            "value": 54,
+            "label": {
+              "es": "Pantallas VS",
+              "en": "VS Screens"
+            }
+          },
+          {
+            "key": "resultsDesigns",
+            "value": 38,
+            "label": {
+              "es": "Diseños Top 8",
+              "en": "Top 8 Layouts"
+            }
+          },
+          {
+            "key": "bracketsDesigns",
+            "value": 17,
+            "label": {
+              "es": "Brackets",
+              "en": "Brackets"
+            }
+          },
+          {
+            "key": "gameProfiles",
+            "value": 10,
+            "label": {
+              "es": "Juegos",
+              "en": "Games"
+            }
+          },
+          {
+            "key": "flags",
+            "value": 3400,
+            "label": {
+              "es": "Banderas",
+              "en": "Flags"
+            },
+            "suffix": "+"
+          },
+          {
+            "key": "sfx",
+            "value": 16,
+            "label": {
+              "es": "Sonidos",
+              "en": "Sounds"
+            }
+          },
+          {
+            "key": "languages",
+            "value": "EN/ES/JA",
+            "label": {
+              "es": "Idiomas",
+              "en": "Languages"
+            }
+          }
+        ],
+        "versionHistory": [],
+        "suggestedVideoUrl": ""
+      }
+    },
+    {
+      "id": "retro-controller-overlay",
+      "index": "02",
+      "name": "Retro Controller Overlay",
+      "formerName": null,
+      "featured": false,
+      "owner": "N5K-dev",
+      "repo": "RetroControllerOverlay",
+      "branch": "main",
+      "sourceType": "github",
+      "status": "live",
+      "metricsParser": "retro-controller",
+      "accent": "#2040FF",
+      "videoUrl": "",
+      "suggestedVideoUrl": "https://youtu.be/T_o_bFc3MkY",
+      "media": [
+        {
+          "src": "./assets/media/retro-controller-overlay/demo-justframes.gif",
+          "kind": "gif",
+          "tag": "JUST-FRAMES",
+          "caption": {
+            "es": "Detecta movimientos exactos en Tekken (como EWGF) y muestra tu historial de botones al instante",
+            "en": "Detects tight Tekken Just-Frames (like EWGF) and displays your live button history"
+          }
+        },
+        {
+          "src": "./assets/media/retro-controller-overlay/demo-layouts.gif",
+          "kind": "gif",
+          "tag": "FORMATOS",
+          "caption": {
+            "es": "Cambia entre mando clásico, Hitbox, palanca arcade animada o teclas WASD sin perder tus controles",
+            "en": "Switch between classic pad, Hitbox, animated arcade stick, or WASD without rebinding"
+          }
+        },
+        {
+          "src": "./assets/media/retro-controller-overlay/menu-visuals.png",
+          "kind": "image",
+          "tag": "ESTILOS",
+          "caption": {
+            "es": "Panel de estilo (tema Mishima ⚡): 9 diseños listos, partículas pixel-art y efecto de inclinación",
+            "en": "Visual picker (Mishima ⚡ theme): 9 instant looks, pixel sparks, and angled perspective"
+          }
+        },
+        {
+          "src": "./assets/media/retro-controller-overlay/menu-layout.png",
+          "kind": "image",
+          "tag": "MODULAR",
+          "caption": {
+            "es": "Combina 8 tipos de cruceta o palanca con 7 disposiciones de botones a tu medida",
+            "en": "Mix 8 D-Pad or stick modules with 7 button arrangements tailored to your controller"
+          }
+        },
+        {
+          "src": "./assets/media/retro-controller-overlay/menu-history.png",
+          "kind": "image",
+          "tag": "HISTORIAL",
+          "caption": {
+            "es": "Historial de entradas estilo modo entrenamiento, adaptable arriba, abajo o a los lados",
+            "en": "Training-mode style input history that docks cleanly above, below, or to either side"
+          }
+        },
+        {
+          "src": "./assets/media/retro-controller-overlay/menu-audio.png",
+          "kind": "image",
+          "tag": "SONIDOS",
+          "caption": {
+            "es": "Elige entre 11 estilos de sonido al pulsar, incluidos clics reales y tonos retro 8-bit",
+            "en": "Pick from 11 button press sound styles, including real tactile clicks and 8-bit tones"
+          }
+        },
+        {
+          "src": "./assets/media/retro-controller-overlay/menu-input.png",
+          "kind": "image",
+          "tag": "CONTROLES",
+          "caption": {
+            "es": "Reconoce tu mando automáticamente y permite configurar botones dobles (macros) en un clic",
+            "en": "Recognizes your controller automatically and lets you set up combo macros in one click"
+          }
+        },
+        {
+          "src": "./assets/media/retro-controller-overlay/menu-obs.png",
+          "kind": "image",
+          "tag": "OBS STUDIO",
+          "caption": {
+            "es": "Guarda hasta 3 perfiles distintos y copia un enlace listo para pegar directamente en OBS",
+            "en": "Save up to 3 quick profiles and copy a clean link ready to paste straight into OBS"
+          }
+        }
+      ],
+      "category": {
+        "es": "Mando pixel-art en pantalla · OBS Studio",
+        "en": "Pixel-art controller overlay · OBS Studio"
+      },
+      "tagline": {
+        "es": "Muestra tus pulsaciones en directo con un mando pixel-art a tu medida, sonidos opcionales y avisos para Tekken.",
+        "en": "Show your live inputs with a customizable pixel-art controller, optional sounds, and Tekken callouts."
+      },
+      "description": {
+        "es": "Muestra en pantalla lo que pulsas con un mando pixel-art nítido y súper personalizable. Puedes mezclar cruceta, palanca arcade animada, Hitbox o teclas WASD con distintos estilos de botones, añadir sonido al pulsar y enseñar el historial de movimientos en tiempo real — con avisos automáticos cuando clavas movimientos difíciles en Tekken, aunque sirve para cualquier juego.",
+        "en": "Show your live button presses with a crisp, deeply customizable pixel-art controller overlay. Mix D-Pads, animated arcade sticks, leverless Hitbox layouts, or WASD keys, add satisfying click sounds, and display real-time input history — complete with Tekken Just-Frame callouts, while working great for any game."
+      },
+      "highlights": {
+        "es": [
+          "Funciona con mandos de PS5, Xbox, Switch, palancas arcade, Hitbox (Haute42) y teclado",
+          "Avisa en pantalla cuando clavas movimientos exactos en Tekken (EWGF, PEWGF, TJU y más)",
+          "Sonidos opcionales al pulsar: desde clics reales de mando y botones arcade hasta 8-bit",
+          "Es un solo archivo ligero: lo configuras a tu gusto y te llevas un enlace listo para OBS"
+        ],
+        "en": [
+          "Works out of the box with PS5, Xbox, Switch, fightsticks, Haute42 leverless & keyboard",
+          "Pop-up callouts whenever you land tight Tekken Just-Frame moves (EWGF, PEWGF, TJU & more)",
+          "Optional press sounds ranging from real tactile controller clicks and arcade buttons to 8-bit",
+          "Just one lightweight file: style it in your browser and paste a ready link into OBS"
+        ]
+      },
+      "stack": [
+        "Un solo archivo",
+        "OBS Studio",
+        "Sonido opcional",
+        "ES / EN"
+      ],
+      "live": {
+        "source": "github",
+        "synced": true,
+        "status": "live",
+        "version": "v4.7",
+        "license": "Open Source",
+        "language": "HTML",
+        "stars": 3,
+        "forks": 0,
+        "openIssues": 0,
+        "pushedAt": "2026-11-20T15:41:29Z",
+        "topics": [],
+        "htmlUrl": "https://github.com/N5K-dev/RetroControllerOverlay",
+        "downloadUrl": "https://github.com/N5K-dev/RetroControllerOverlay",
+        "lastCommit": {
+          "sha": "57f695f",
+          "date": "2026-11-20T15:41:26Z",
+          "message": "docs: display YouTube trailer video in README & move layouts GIF to Layout section",
+          "url": "https://github.com/N5K-dev/RetroControllerOverlay/commit/57f695fb67314e9b22a2c510cbbea06e03ace63f"
+        },
+        "recentCommits": [
+          {
+            "sha": "57f695f",
+            "date": "2026-11-20T15:41:26Z",
+            "message": "docs: display YouTube trailer video in README & move layouts GIF to Layout section",
+            "url": "https://github.com/N5K-dev/RetroControllerOverlay/commit/57f695fb67314e9b22a2c510cbbea06e03ace63f"
+          },
+          {
+            "sha": "6bc4b2b",
+            "date": "2026-11-20T15:38:21Z",
+            "message": "docs: link demo GIF to YouTube trailer",
+            "url": "https://github.com/N5K-dev/RetroControllerOverlay/commit/6bc4b2b1eea4fce77391312a84cd98218ec451e8"
+          },
+          {
+            "sha": "1295e50",
+            "date": "2026-11-20T15:26:23Z",
+            "message": "feat: v4.7 modular studio, history studio, ES/EN i18n, real MP3 audio pack & reworked README",
+            "url": "https://github.com/N5K-dev/RetroControllerOverlay/commit/1295e50dabcc76a2af56e56bdcb9af5e95833b67"
+          },
+          {
+            "sha": "e0da84b",
+            "date": "2026-11-19T14:52:04Z",
+            "message": "feat: v3 visual/audio synth studio, Tekken 8 60FPS Just-Frame detector (250Hz), exact input history & socials footer",
+            "url": "https://github.com/N5K-dev/RetroControllerOverlay/commit/e0da84ba9ffb873b61e3fe3ad90635fd5fc14048"
+          },
+          {
+            "sha": "dbd18d1",
+            "date": "2026-11-19T11:38:41Z",
+            "message": "fix: remove drawer shadow bleed when closed (checkpoint before customization overhaul)",
+            "url": "https://github.com/N5K-dev/RetroControllerOverlay/commit/dbd18d19e0112a875108c779513a3e4e43f739f7"
+          }
+        ],
+        "latestRelease": {
+          "tag": "v4.7",
+          "name": "v4.7 — Estudio modular, historial y sonidos reales",
+          "publishedAt": "2026-11-20T16:26:23+01:00",
+          "url": "https://github.com/N5K-dev/RetroControllerOverlay/commit/1295e50",
+          "notes": "Selector modular de mandos y palancas, historial estilo entrenamiento con 6 diseños, idioma español/inglés y pack de sonidos táctiles reales integrado."
+        },
+        "releases": [],
+        "metrics": [
+          {
+            "key": "pollingHz",
+            "value": 250,
+            "label": {
+              "es": "Respuesta",
+              "en": "Response"
+            },
+            "suffix": " Hz"
+          },
+          {
+            "key": "justFrames",
+            "value": 9,
+            "label": {
+              "es": "Just-Frames",
+              "en": "Just-Frames"
+            }
+          },
+          {
+            "key": "dirModules",
+            "value": 8,
+            "label": {
+              "es": "Crucetas / Sticks",
+              "en": "D-Pads / Sticks"
+            }
+          },
+          {
+            "key": "themes",
+            "value": 9,
+            "label": {
+              "es": "Temas",
+              "en": "Themes"
+            }
+          },
+          {
+            "key": "soundEngines",
+            "value": 11,
+            "label": {
+              "es": "Sonidos",
+              "en": "Sound Packs"
+            }
+          }
+        ],
+        "versionHistory": [],
+        "suggestedVideoUrl": "https://youtu.be/T_o_bFc3MkY"
+      }
+    },
+    {
+      "id": "polypad-3d",
+      "index": "03",
+      "name": "PolyPad 3D",
+      "formerName": "Controller propio Overlay Y2K",
+      "featured": false,
+      "owner": "N5K-dev",
+      "repo": "polypad-3d",
+      "branch": "main",
+      "sourceType": "github",
+      "status": "live",
+      "metricsParser": "generic-readme",
+      "accent": "#2040FF",
+      "videoUrl": "",
+      "suggestedVideoUrl": "",
+      "media": [
+        {
+          "src": "./assets/media/polypad-3d/02-ps2-ocean-translucent.png",
+          "kind": "image",
+          "tag": "PS2 Y2K CLEAR",
+          "caption": {
+            "es": "DualShock 2 azul translúcido al estilo años 2000, dejando ver los motores y la placa por dentro",
+            "en": "2000s translucent Ocean Blue DualShock 2 revealing the rumble motors and circuit board inside"
+          }
+        },
+        {
+          "src": "./assets/media/polypad-3d/01-ps2-satin-crt.png",
+          "kind": "image",
+          "tag": "PS2 SATIN",
+          "caption": {
+            "es": "PS2 DualShock 2 en negro satinado con la luz roja de Analog y tono cálido de tele de tubo",
+            "en": "Satin Black PS2 DualShock 2 with its iconic red Analog light and warm CRT room glow"
+          }
+        },
+        {
+          "src": "./assets/media/polypad-3d/03-ps5-dualsense.png",
+          "kind": "image",
+          "tag": "PS5 DUALSENSE",
+          "caption": {
+            "es": "PS5 DualSense en blanco y negro con las tiras de luz azul del panel táctil",
+            "en": "Two-tone PS5 DualSense featuring glowing PlayStation blue strips around the touchpad"
+          }
+        },
+        {
+          "src": "./assets/media/polypad-3d/04-ps5-30th-anniversary.png",
+          "kind": "image",
+          "tag": "PS5 30TH ANNIV.",
+          "caption": {
+            "es": "PS5 DualSense con acabado homenaje 30 aniversario en gris clásico de PS1 y botones de color",
+            "en": "30th Anniversary tribute look blending classic PS1 grey with colorful symbols on a PS5 pad"
+          }
+        },
+        {
+          "src": "./assets/media/polypad-3d/05-ps4-dualshock4.png",
+          "kind": "image",
+          "tag": "PS4 DS4",
+          "caption": {
+            "es": "PS4 DualShock 4 en negro con barra de luz superior, touchpad y sticks en movimiento",
+            "en": "Jet Black PS4 DualShock 4 with top lightbar, touchpad detail, and live stick movement"
+          }
+        },
+        {
+          "src": "./assets/media/polypad-3d/06-ps1-og-1994.png",
+          "kind": "image",
+          "tag": "PS1 OG 1994",
+          "caption": {
+            "es": "El mando original de PS1 de 1994 en gris clásico, fiel a la forma plana sin sticks",
+            "en": "The original 1994 PS1 controller in classic grey, true to its flat no-stick silhouette"
+          }
+        },
+        {
+          "src": "./assets/media/polypad-3d/07-studio-config.png",
+          "kind": "image",
+          "tag": "MENÚ F2",
+          "caption": {
+            "es": "Menú integrado (tecla F2) para cambiar de generación, acabado, cámara o importar modelos 3D",
+            "en": "Built-in menu (F2 key) to swap generations, finishes, camera angles, or custom 3D models"
+          }
+        }
+      ],
+      "category": {
+        "es": "Mando PlayStation en 3D · Estética 2000s",
+        "en": "3D PlayStation controller overlay · 2000s vibe"
+      },
+      "tagline": {
+        "es": "Seis generaciones de mandos PlayStation en 3D real, carcasas transparentes de los 2000 y cámara libre para OBS.",
+        "en": "Six PlayStation controller generations in real-time 3D with clear 2000s shells and free camera angles."
+      },
+      "description": {
+        "es": "Un mando de PlayStation en 3D real que reacciona en directo a cada botón, gatillo y movimiento de los sticks. Incluye las seis generaciones (desde el mando gris de PS1 hasta el DualSense de PS5), carcasas translúcidas de los 2000 donde se ven los motores por dentro y cámara libre para colocarlo en el ángulo exacto que encaje con tu directo.",
+        "en": "A real-time 3D PlayStation controller that reacts live to every button press, trigger squeeze, and stick tilt. Covers all six generations (from the original PS1 grey pad to the PS5 DualSense), translucent 2000s shells showing the rumble motors inside, and free camera angles to fit neatly into your stream."
+      },
+      "highlights": {
+        "es": [
+          "6 generaciones listas para alternar en un clic: PS1 clásica, PS1 DualShock, PS2, PS3, PS4 y PS5",
+          "13 acabados, incluidas carcasas transparentes Y2K en azul, humo, verde o rojo con interior visible",
+          "Gira el mando con el ratón, elige iluminación cálida estilo tele de tubo o importa tus propios modelos 3D",
+          "Un único archivo ligero que funciona sin internet, con sonido táctil opcional y enlace directo a OBS"
+        ],
+        "en": [
+          "6 generations ready to swap in one click: classic PS1, PS1 DualShock, PS2, PS3, PS4 & PS5",
+          "13 finishes including clear Y2K shells in ocean blue, smoke, emerald, or crimson with visible internals",
+          "Orbit freely with your mouse, pick warm 2000s CRT lighting, or drop in your own custom 3D models",
+          "One lightweight offline file with optional tactile clicks and a ready-to-paste OBS link"
+        ]
+      },
+      "stack": [
+        "3D en vivo",
+        "PS1 a PS5",
+        "Un solo archivo",
+        "OBS Studio"
+      ],
+      "live": {
+        "source": "github",
+        "synced": true,
+        "status": "live",
+        "version": "v1.0.0",
+        "license": "Open Source",
+        "language": "HTML",
+        "stars": 0,
+        "forks": 0,
+        "openIssues": 0,
+        "pushedAt": "2026-12-31T01:09:08Z",
+        "topics": [
+          "controller-overlay",
+          "obs-overlay",
+          "playstation",
+          "streaming",
+          "webgl2",
+          "y2k",
+          "zero-dependencies"
+        ],
+        "htmlUrl": "https://github.com/N5K-dev/polypad-3d",
+        "downloadUrl": "https://github.com/N5K-dev/polypad-3d/releases/tag/v1.0.0",
+        "lastCommit": {
+          "sha": "3343b40",
+          "date": "2026-12-31T01:08:46Z",
+          "message": "feat: initial public release of PolyPad 3D (PS1-PS5 WebGL2 controller overlay)",
+          "url": "https://github.com/N5K-dev/polypad-3d/commit/3343b40cd3a0181b45cbb059dafce1aa62ec6c20"
+        },
+        "recentCommits": [
+          {
+            "sha": "3343b40",
+            "date": "2026-12-31T01:08:46Z",
+            "message": "feat: initial public release of PolyPad 3D (PS1-PS5 WebGL2 controller overlay)",
+            "url": "https://github.com/N5K-dev/polypad-3d/commit/3343b40cd3a0181b45cbb059dafce1aa62ec6c20"
+          }
+        ],
+        "latestRelease": {
+          "tag": "v1.0.0",
+          "name": "PolyPad 3D v1.0.0 — PS1 to PS5 3D Controller Overlay",
+          "publishedAt": "2026-12-31T01:09:08Z",
+          "url": "https://github.com/N5K-dev/polypad-3d/releases/tag/v1.0.0",
+          "prerelease": false,
+          "notes": "🎮 PolyPad 3D v1.0.0 — Lanzamiento Oficial Overlay de mando PlayStation en 3D real (PS1 a PS5) con estética 2000s / CRT en un único archivo index.html, sin dependencias y 100% gratuito para OBS Studio. ✨ Novedades incluidas 6 generaciones PlayStation en 3D: PS1 Digital OG (1994), PS1 DualShock (199…",
+          "assets": [
+            {
+              "name": "PolyPad-3D-v1.0.0.zip",
+              "size": 242085,
+              "downloads": 0,
+              "url": "https://github.com/N5K-dev/polypad-3d/releases/download/v1.0.0/PolyPad-3D-v1.0.0.zip"
+            }
+          ]
+        },
+        "releases": [
+          {
+            "tag": "v1.0.0",
+            "name": "PolyPad 3D v1.0.0 — PS1 to PS5 3D Controller Overlay",
+            "publishedAt": "2026-12-31T01:09:08Z",
+            "url": "https://github.com/N5K-dev/polypad-3d/releases/tag/v1.0.0",
+            "prerelease": false,
+            "notes": "🎮 PolyPad 3D v1.0.0 — Lanzamiento Oficial Overlay de mando PlayStation en 3D real (PS1 a PS5) con estética 2000s / CRT en un único archivo index.html, sin dependencias y 100% gratuito para OBS Studio. ✨ Novedades incluidas 6 generaciones PlayStation en 3D: PS1 Digital OG (1994), PS1 DualShock (199…",
+            "assets": [
+              {
+                "name": "PolyPad-3D-v1.0.0.zip",
+                "size": 242085,
+                "downloads": 0,
+                "url": "https://github.com/N5K-dev/polypad-3d/releases/download/v1.0.0/PolyPad-3D-v1.0.0.zip"
+              }
+            ]
+          }
+        ],
+        "metrics": [
+          {
+            "key": "generations",
+            "value": 6,
+            "label": {
+              "es": "Mandos PS1–PS5",
+              "en": "PS1–PS5 Pads"
+            }
+          },
+          {
+            "key": "editions",
+            "value": 13,
+            "label": {
+              "es": "Acabados",
+              "en": "Finishes"
+            }
+          },
+          {
+            "key": "cameras",
+            "value": 6,
+            "label": {
+              "es": "Ángulos rápidos",
+              "en": "Camera Angles"
+            }
+          },
+          {
+            "key": "pollingHz",
+            "value": 250,
+            "suffix": " Hz",
+            "label": {
+              "es": "Respuesta",
+              "en": "Response"
+            }
+          }
+        ],
+        "versionHistory": [],
+        "suggestedVideoUrl": ""
+      }
+    },
+    {
+      "id": "openslate",
+      "index": "04",
+      "name": "OpenSlate",
+      "formerName": "Standby Studio (Intro de streaming)",
+      "featured": false,
+      "owner": "N5K-dev",
+      "repo": "standby-studio",
+      "branch": "main",
+      "sourceType": "github",
+      "status": "live",
+      "metricsParser": "generic-readme",
+      "accent": "#CEFF1A",
+      "videoUrl": "",
+      "suggestedVideoUrl": "",
+      "media": [
+        {
+          "src": "./assets/media/openslate/06-swiss-broadcast.png",
+          "kind": "image",
+          "tag": "EDITORIAL",
+          "caption": {
+            "es": "Portada editorial limpia «DIRECTO EN BREVE» con cuenta atrás en vivo lista para abrir stream",
+            "en": "Clean editorial «STARTING SOON» slate with a live countdown timer ready to open your stream"
+          }
+        },
+        {
+          "src": "./assets/media/openslate/07-obs-exported-example.png",
+          "kind": "image",
+          "tag": "EJEMPLO OBS",
+          "caption": {
+            "es": "Ejemplo real ya exportado para OBS: portada personalizada de Nordi5ke lista para usar en escena",
+            "en": "Real standalone screen exported for OBS: Nordi5ke's own custom animated stream intro"
+          }
+        },
+        {
+          "src": "./assets/media/openslate/05-layout-pvm-nordi.png",
+          "kind": "image",
+          "tag": "MONITOR + CHAT",
+          "caption": {
+            "es": "Diseño estilo monitor retro con texto 3D en rojo, bloque de estado y ventana de chat integrada",
+            "en": "Retro monitor scene combining red 3D chrome text, status box, and an integrated chat frame"
+          }
+        },
+        {
+          "src": "./assets/media/openslate/08-layout-nordi-os.png",
+          "kind": "image",
+          "tag": "RETRO OS",
+          "caption": {
+            "es": "Escena inspirada en un escritorio retro con rótulo 3D animado, barras de música y chat lateral",
+            "en": "Nostalgic desktop-style screen with an animated 3D title, music bars, and side chat window"
+          }
+        },
+        {
+          "src": "./assets/media/openslate/04-polygon1993-crt.png",
+          "kind": "image",
+          "tag": "TV 90s",
+          "caption": {
+            "es": "Estilo televisión analógica de los 90 con colores vibrantes y cuenta atrás de 5 minutos",
+            "en": "Vibrant 90s analog TV aesthetic complete with a live 5-minute countdown"
+          }
+        },
+        {
+          "src": "./assets/media/openslate/03-nordi-3d-orbit.png",
+          "kind": "image",
+          "tag": "CROMO 3D",
+          "caption": {
+            "es": "Texto en 3D efecto cromo con frase girando alrededor, ideal para intros llamativas",
+            "en": "Metallic 3D chrome lettering with an orbiting text ring for bold stream openers"
+          }
+        },
+        {
+          "src": "./assets/media/openslate/02-persiana-riso.png",
+          "kind": "image",
+          "tag": "PÓSTER",
+          "caption": {
+            "es": "Estilo póster colorido con textura granulada y sello personalizable en la esquina",
+            "en": "Colorful print-inspired poster backdrop with grain texture and a custom corner badge"
+          }
+        },
+        {
+          "src": "./assets/media/openslate/01-studio-workspace.png",
+          "kind": "image",
+          "tag": "EDITOR",
+          "caption": {
+            "es": "Vista del editor completo: cambia colores, textos, cuenta atrás y exporta a OBS en un clic",
+            "en": "Full editor view: tweak colors, text, and countdowns, then export straight to OBS in one click"
+          }
+        }
+      ],
+      "category": {
+        "es": "Pantallas de inicio y descansos · OBS Studio",
+        "en": "Starting-soon & break screens · OBS Studio"
+      },
+      "tagline": {
+        "es": "Crea pantallas animadas de inicio, descansos y marcos de chat desde el navegador sin programas de edición.",
+        "en": "Design animated starting-soon screens, breaks, and chat frames right in your browser."
+      },
+      "description": {
+        "es": "Crea en minutos tus pantallas de «Empezando en breve», descansos o marcos con chat sin necesitar After Effects ni programas de edición. Eliges entre decenas de estilos animados —desde pósteres limpios hasta rótulos 3D cromados o estética retro de televisión—, ajustas texto y cuenta atrás, y lo sacas listo para OBS o como vídeo.",
+        "en": "Build animated \"Starting Soon\", break screens, and chat layouts in minutes — no After Effects or video editors needed. Pick from dozens of ready-made styles ranging from crisp editorial posters to 3D chrome titles and retro TV frames, set your countdown, and export straight for OBS or as a video."
+      },
+      "highlights": {
+        "es": [
+          "63 estilos visuales ya preparados para arrancar rápido y un botón aleatorio si buscas ideas",
+          "Desde portadas editoriales limpias hasta rótulos 3D brillantes y marcos de televisión retro",
+          "Cuenta atrás en vivo, etiqueta de directo, texto personalizable y 20 estilos de marco para el chat",
+          "Descarga tu escena lista para abrir en OBS o grábala directamente en vídeo desde el navegador"
+        ],
+        "en": [
+          "63 ready-made visual styles to start fast, plus a one-click randomize button for instant ideas",
+          "From clean editorial covers to metallic 3D titles and nostalgic retro TV / desktop layouts",
+          "Live countdown timer, stream status badge, custom text, and 20 matching chat frame designs",
+          "Export a self-contained screen ready for OBS or record it straight to video in your browser"
+        ]
+      },
+      "stack": [
+        "Editor visual",
+        "Exportar a OBS",
+        "Grabar vídeo",
+        "Sin instalar nada"
+      ],
+      "live": {
+        "source": "github",
+        "synced": true,
+        "status": "live",
+        "version": "main",
+        "license": "Open Source",
+        "language": "JavaScript",
+        "stars": 0,
+        "forks": 0,
+        "openIssues": 0,
+        "pushedAt": "2026-12-31T01:01:46Z",
+        "topics": [
+          "motion-graphics",
+          "obs",
+          "overlay",
+          "starting-soon",
+          "streaming",
+          "webgl"
+        ],
+        "htmlUrl": "https://github.com/N5K-dev/standby-studio",
+        "downloadUrl": "https://github.com/N5K-dev/standby-studio",
+        "lastCommit": {
+          "sha": "2d6e43e",
+          "date": "2026-12-31T01:01:39Z",
+          "message": "Initial release: STANDBY STUDIO (53 presets, WebGL 3D chrome engine, Broadcast Layouts & OBS exporter)",
+          "url": "https://github.com/N5K-dev/standby-studio/commit/2d6e43edc751649d736e0ca65c4425bfe71b734e"
+        },
+        "recentCommits": [
+          {
+            "sha": "2d6e43e",
+            "date": "2026-12-31T01:01:39Z",
+            "message": "Initial release: STANDBY STUDIO (53 presets, WebGL 3D chrome engine, Broadcast Layouts & OBS exporter)",
+            "url": "https://github.com/N5K-dev/standby-studio/commit/2d6e43edc751649d736e0ca65c4425bfe71b734e"
+          }
+        ],
+        "latestRelease": null,
+        "releases": [],
+        "metrics": [
+          {
+            "key": "themes",
+            "value": 63,
+            "label": {
+              "es": "Estilos listos",
+              "en": "Ready Styles"
+            }
+          },
+          {
+            "key": "bgModes",
+            "value": 15,
+            "label": {
+              "es": "Fondos animados",
+              "en": "Backdrops"
+            }
+          },
+          {
+            "key": "chatFrames",
+            "value": 20,
+            "label": {
+              "es": "Marcos de chat",
+              "en": "Chat Frames"
+            }
+          },
+          {
+            "key": "fonts",
+            "value": 46,
+            "suffix": "+",
+            "label": {
+              "es": "Tipografías",
+              "en": "Fonts"
+            }
+          }
+        ],
+        "versionHistory": [],
+        "suggestedVideoUrl": ""
+      }
+    },
+    {
+      "id": "keyradar",
+      "index": "05",
+      "name": "KeyRadar",
+      "formerName": "Teclado + Raton Overlay",
+      "featured": false,
+      "owner": "N5K-dev",
+      "repo": "keyradar",
+      "branch": "main",
+      "sourceType": "github",
+      "status": "live",
+      "metricsParser": "generic-readme",
+      "accent": "#FF3B24",
+      "videoUrl": "",
+      "suggestedVideoUrl": "",
+      "media": [
+        {
+          "src": "./assets/media/keyradar/01-resident-typewriter-radar.png",
+          "kind": "image",
+          "tag": "INK RIBBON",
+          "caption": {
+            "es": "Estilo Ink Ribbon: teclas redondas tipo máquina de escribir, TAB rojo y radar circular dorado",
+            "en": "Ink Ribbon style: round vintage typewriter keys, red TAB accent, and golden circular mouse radar"
+          }
+        },
+        {
+          "src": "./assets/media/keyradar/02-clean-disc-pro.png",
+          "kind": "image",
+          "tag": "CLEAN DISC",
+          "caption": {
+            "es": "Clean Disc Pro: look minimalista para directos competitivos con estela limpia de ratón",
+            "en": "Clean Disc Pro: sleek competitive look with subtle key sparks and a crisp mouse aim trail"
+          }
+        },
+        {
+          "src": "./assets/media/keyradar/03-mechanical-gmk-laser.png",
+          "kind": "image",
+          "tag": "GMK LASER",
+          "caption": {
+            "es": "GMK Laser: estética de teclado mecánico custom con teclas iluminadas y disco a juego",
+            "en": "GMK Laser: custom mechanical keycap aesthetic paired with a matching neon mouse disc"
+          }
+        },
+        {
+          "src": "./assets/media/keyradar/04-cyberpunk-neon.png",
+          "kind": "image",
+          "tag": "CYBER NEON",
+          "caption": {
+            "es": "Cyberpunk 2077: teclas con contorno neón luminoso y radar circular estilo futurista",
+            "en": "Cyberpunk 2077: glowing neon key outlines paired with a futuristic circular mouse radar"
+          }
+        },
+        {
+          "src": "./assets/media/keyradar/05-retro-pixel.png",
+          "kind": "image",
+          "tag": "RETRO 16-BIT",
+          "caption": {
+            "es": "Retro 16-Bit: teclas de aspecto pixel-art acompañadas de un radar de ratón retro",
+            "en": "Retro 16-Bit: crisp pixel-art keycaps matched with a nostalgic 16-bit mouse radar"
+          }
+        },
+        {
+          "src": "./assets/media/keyradar/06-ibm-model-m-90s.png",
+          "kind": "image",
+          "tag": "IBM MODEL M",
+          "caption": {
+            "es": "IBM Model M: homenaje a los teclados beige clásicos de los 90 con sonido mecánico tradicional",
+            "en": "IBM Model M: tribute to classic 90s beige keyboards with authentic retro click sounds"
+          }
+        },
+        {
+          "src": "./assets/media/keyradar/07-studio-config.png",
+          "kind": "image",
+          "tag": "MENÚ F2",
+          "caption": {
+            "es": "Menú de configuración (tecla F2): busca cualquier ajuste al instante y cambia de tema en un clic",
+            "en": "Settings menu (F2 key): search any tweak live and swap between 24 themes in one click"
+          }
+        }
+      ],
+      "category": {
+        "es": "Teclado y ratón en pantalla · OBS Studio",
+        "en": "Keyboard & mouse overlay · OBS Studio"
+      },
+      "tagline": {
+        "es": "Teclado personalizable y radar circular de ratón con estela luminosa, compatible con cualquier juego en Windows.",
+        "en": "Customizable keyboard and circular mouse radar with a glowing aim trail for any PC game."
+      },
+      "description": {
+        "es": "Enseña tus pulsaciones de teclado y el movimiento real del ratón con un diseño limpio y con personalidad. Puedes dejar solo las teclas flotando o ponerles base, elegir entre teclado completo, español con Ñ o medio teclado compacto, y acompañarlo de un radar circular que dibuja la estela al mover el ratón — incluso en juegos en primera persona.",
+        "en": "Display your live keystrokes and real mouse movement with a clean overlay that actually has personality. Float transparent keys or add a deskmat base, pick from full, Spanish Ñ, or compact gaming layouts, and pair them with a circular mouse radar that traces your aim — even in locked-cursor FPS games."
+      },
+      "highlights": {
+        "es": [
+          "16 distribuciones (incluido teclado español con Ñ, WASD compacto, 60%, MOBA y solo ratón)",
+          "24 temas visuales y 12 diseños de radar circular para ver la dirección y estela del ratón",
+          "Incluye lanzador ligero para Windows que detecta teclado y ratón dentro de cualquier juego",
+          "18 sonidos de teclado opcionales (mecánico, máquina de escribir, retro) y contador de velocidad"
+        ],
+        "en": [
+          "16 layouts (including Spanish Ñ, compact WASD, 60%, MOBA, and mouse-only setups)",
+          "24 visual themes and 12 circular mouse radar styles showing your real movement trail",
+          "Includes a lightweight Windows helper so keys and mouse work smoothly inside any game",
+          "18 optional typing sound packs (mechanical, typewriter, retro) plus optional live speed stats"
+        ]
+      },
+      "stack": [
+        "Teclado + Ratón",
+        "Español Ñ / ANSI",
+        "Sonido opcional",
+        "OBS Studio"
+      ],
+      "live": {
+        "source": "github",
+        "synced": true,
+        "status": "live",
+        "version": "v1.0.0",
+        "license": "Open Source",
+        "language": "HTML",
+        "stars": 0,
+        "forks": 0,
+        "openIssues": 0,
+        "pushedAt": "2026-12-31T01:09:19Z",
+        "topics": [
+          "input-overlay",
+          "keyboard-overlay",
+          "mouse-overlay",
+          "obs-overlay",
+          "streaming",
+          "zero-dependencies"
+        ],
+        "htmlUrl": "https://github.com/N5K-dev/keyradar",
+        "downloadUrl": "https://github.com/N5K-dev/keyradar/releases/tag/v1.0.0",
+        "lastCommit": {
+          "sha": "499cb4c",
+          "date": "2026-12-31T01:09:04Z",
+          "message": "feat: initial public release of KeyRadar (2.5D keyboard + mouse radar overlay & Win32 bridge)",
+          "url": "https://github.com/N5K-dev/keyradar/commit/499cb4ca25769e37775d1e957d5511a86a76fde3"
+        },
+        "recentCommits": [
+          {
+            "sha": "499cb4c",
+            "date": "2026-12-31T01:09:04Z",
+            "message": "feat: initial public release of KeyRadar (2.5D keyboard + mouse radar overlay & Win32 bridge)",
+            "url": "https://github.com/N5K-dev/keyradar/commit/499cb4ca25769e37775d1e957d5511a86a76fde3"
+          }
+        ],
+        "latestRelease": {
+          "tag": "v1.0.0",
+          "name": "KeyRadar v1.0.0 — Keyboard & Mouse Radar Overlay + Bridge",
+          "publishedAt": "2026-12-31T01:09:20Z",
+          "url": "https://github.com/N5K-dev/keyradar/releases/tag/v1.0.0",
+          "prerelease": false,
+          "notes": "⌨️🖱️ KeyRadar v1.0.0 — Lanzamiento Oficial Overlay personalizable de Teclado + Radar Circular de Ratón con estela luminosa, 16 distribuciones (incluyendo Español ISO Ñ), 24 temas visuales, 12 diseños de radar y 18 packs de sonido opcionales para OBS Studio. ✨ Novedades incluidas 16 distribuciones…",
+          "assets": [
+            {
+              "name": "KeyRadar-v1.0.0.zip",
+              "size": 117909,
+              "downloads": 0,
+              "url": "https://github.com/N5K-dev/keyradar/releases/download/v1.0.0/KeyRadar-v1.0.0.zip"
+            }
+          ]
+        },
+        "releases": [
+          {
+            "tag": "v1.0.0",
+            "name": "KeyRadar v1.0.0 — Keyboard & Mouse Radar Overlay + Bridge",
+            "publishedAt": "2026-12-31T01:09:20Z",
+            "url": "https://github.com/N5K-dev/keyradar/releases/tag/v1.0.0",
+            "prerelease": false,
+            "notes": "⌨️🖱️ KeyRadar v1.0.0 — Lanzamiento Oficial Overlay personalizable de Teclado + Radar Circular de Ratón con estela luminosa, 16 distribuciones (incluyendo Español ISO Ñ), 24 temas visuales, 12 diseños de radar y 18 packs de sonido opcionales para OBS Studio. ✨ Novedades incluidas 16 distribuciones…",
+            "assets": [
+              {
+                "name": "KeyRadar-v1.0.0.zip",
+                "size": 117909,
+                "downloads": 0,
+                "url": "https://github.com/N5K-dev/keyradar/releases/download/v1.0.0/KeyRadar-v1.0.0.zip"
+              }
+            ]
+          }
+        ],
+        "metrics": [
+          {
+            "key": "layouts",
+            "value": 16,
+            "label": {
+              "es": "Teclados",
+              "en": "Layouts"
+            }
+          },
+          {
+            "key": "themes",
+            "value": 24,
+            "label": {
+              "es": "Temas",
+              "en": "Themes"
+            }
+          },
+          {
+            "key": "radarSkins",
+            "value": 12,
+            "label": {
+              "es": "Estilos radar",
+              "en": "Radar Styles"
+            }
+          },
+          {
+            "key": "audioPacks",
+            "value": 18,
+            "label": {
+              "es": "Sonidos",
+              "en": "Sound Packs"
+            }
+          }
+        ],
+        "versionHistory": [],
+        "suggestedVideoUrl": ""
+      }
+    }
+  ],
+  "activityFeed": [
+    {
+      "id": "keyradar-rel-v1.0.0",
+      "projectId": "keyradar",
+      "projectIndex": "05",
+      "projectName": "KeyRadar",
+      "type": "release",
+      "tag": "v1.0.0",
+      "title": "KeyRadar v1.0.0 — Keyboard & Mouse Radar Overlay + Bridge",
+      "summary": "⌨️🖱️ KeyRadar v1.0.0 — Lanzamiento Oficial Overlay personalizable de Teclado + Radar Circular de Ratón con estela luminosa, 16 distribuciones (incluyendo Español ISO Ñ), 24 temas visuales, 12 diseños de radar y 18 packs de sonido opcionales para OBS Studio. ✨ Novedades incluidas 16 distribuciones…",
+      "date": "2026-12-31T01:09:20Z",
+      "url": "https://github.com/N5K-dev/keyradar/releases/tag/v1.0.0",
+      "source": "github"
+    },
+    {
+      "id": "polypad-3d-rel-v1.0.0",
+      "projectId": "polypad-3d",
+      "projectIndex": "03",
+      "projectName": "PolyPad 3D",
+      "type": "release",
+      "tag": "v1.0.0",
+      "title": "PolyPad 3D v1.0.0 — PS1 to PS5 3D Controller Overlay",
+      "summary": "🎮 PolyPad 3D v1.0.0 — Lanzamiento Oficial Overlay de mando PlayStation en 3D real (PS1 a PS5) con estética 2000s / CRT en un único archivo index.html, sin dependencias y 100% gratuito para OBS Studio. ✨ Novedades incluidas 6 generaciones PlayStation en 3D: PS1 Digital OG (1994), PS1 DualShock (199…",
+      "date": "2026-12-31T01:09:08Z",
+      "url": "https://github.com/N5K-dev/polypad-3d/releases/tag/v1.0.0",
+      "source": "github"
+    },
+    {
+      "id": "keyradar-commit-499cb4c",
+      "projectId": "keyradar",
+      "projectIndex": "05",
+      "projectName": "KeyRadar",
+      "type": "commit",
+      "sha": "499cb4c",
+      "title": "feat: initial public release of KeyRadar (2.5D keyboard + mouse radar overlay & Win32 bridge)",
+      "summary": "",
+      "date": "2026-12-31T01:09:04Z",
+      "url": "https://github.com/N5K-dev/keyradar/commit/499cb4ca25769e37775d1e957d5511a86a76fde3",
+      "source": "github"
+    },
+    {
+      "id": "polypad-3d-commit-3343b40",
+      "projectId": "polypad-3d",
+      "projectIndex": "03",
+      "projectName": "PolyPad 3D",
+      "type": "commit",
+      "sha": "3343b40",
+      "title": "feat: initial public release of PolyPad 3D (PS1-PS5 WebGL2 controller overlay)",
+      "summary": "",
+      "date": "2026-12-31T01:08:46Z",
+      "url": "https://github.com/N5K-dev/polypad-3d/commit/3343b40cd3a0181b45cbb059dafce1aa62ec6c20",
+      "source": "github"
+    },
+    {
+      "id": "openslate-commit-2d6e43e",
+      "projectId": "openslate",
+      "projectIndex": "04",
+      "projectName": "OpenSlate",
+      "type": "commit",
+      "sha": "2d6e43e",
+      "title": "Initial release: STANDBY STUDIO (53 presets, WebGL 3D chrome engine, Broadcast Layouts & OBS exporter)",
+      "summary": "",
+      "date": "2026-12-31T01:01:39Z",
+      "url": "https://github.com/N5K-dev/standby-studio/commit/2d6e43edc751649d736e0ca65c4425bfe71b734e",
+      "source": "github"
+    },
+    {
+      "id": "fgc-open-scorebars-rel-v3.4.8",
+      "projectId": "fgc-open-scorebars",
+      "projectIndex": "01",
+      "projectName": "FGC Open Scorebars",
+      "type": "release",
+      "tag": "v3.4.8",
+      "title": "v3.4.8 — Minor Fixes & Stability",
+      "summary": "🇬🇧 English Minor Fixes & Stability Fixed minor visual alignment and render-centering edge cases between the Control Panel preview and live OBS output. Improved smooth real-time dragging for all VS Splash elements and general stability. 🇪🇸 Español Corrección de Fallos Menores y Estabilidad Corre…",
+      "date": "2026-12-30T23:15:08Z",
+      "url": "https://github.com/N5K-dev/fgc-open-scorebars/releases/tag/v3.4.8",
+      "source": "github"
+    },
+    {
+      "id": "fgc-open-scorebars-commit-9fbe02f",
+      "projectId": "fgc-open-scorebars",
+      "projectIndex": "01",
+      "projectName": "FGC Open Scorebars",
+      "type": "commit",
+      "sha": "9fbe02f",
+      "title": "Release v3.4.8: Minor fixes and VS Splash stability",
+      "summary": "",
+      "date": "2026-12-30T23:14:25Z",
+      "url": "https://github.com/N5K-dev/fgc-open-scorebars/commit/9fbe02f54373b64a5415e894d9e6a3a2bcd04da8",
+      "source": "github"
+    },
+    {
+      "id": "fgc-open-scorebars-rel-v3.4.7",
+      "projectId": "fgc-open-scorebars",
+      "projectIndex": "01",
+      "projectName": "FGC Open Scorebars",
+      "type": "release",
+      "tag": "v3.4.7",
+      "title": "v3.4.7 — Flag Studio, Sync Fixes & Stability",
+      "summary": "🇬🇧 What's New in v3.4.7 Unified Flag Studio (All Presets + Custom Overlays): Full control over flag scale, width, height, X/Y offset, corner radius, independent slant, and distortion-free fade-in/fade-out across all 100+ presets, Smash, and Custom Overlays. Cross-Workspace Sync Fixes: Resolved re…",
+      "date": "2026-12-27T15:54:14Z",
+      "url": "https://github.com/N5K-dev/fgc-open-scorebars/releases/tag/v3.4.7",
+      "source": "github"
+    },
+    {
+      "id": "fgc-open-scorebars-commit-15ea22e",
+      "projectId": "fgc-open-scorebars",
+      "projectIndex": "01",
+      "projectName": "FGC Open Scorebars",
+      "type": "commit",
+      "sha": "15ea22e",
+      "title": "Release v3.4.7: Unified Flag Studio, Cross-Workspace Sync, Typography & Stability",
+      "summary": "",
+      "date": "2026-12-27T15:54:06Z",
+      "url": "https://github.com/N5K-dev/fgc-open-scorebars/commit/15ea22ed4eead8679f88efe70b817bae69ed81d2",
+      "source": "github"
+    },
+    {
+      "id": "fgc-open-scorebars-rel-v3.4.6",
+      "projectId": "fgc-open-scorebars",
+      "projectIndex": "01",
+      "projectName": "FGC Open Scorebars",
+      "type": "release",
+      "tag": "v3.4.6",
+      "title": "v3.4.6 — Minor Fixes & Improvements",
+      "summary": "🇬🇧 What's New in v3.4.6 Minor fixes and general stability improvements across character assets, Results, and Scorebars. 🇪🇸 Novedades en v3.4.6 Correcciones menores y mejoras generales de estabilidad en carga de assets, Resultados y Marcadores.",
+      "date": "2026-12-23T22:22:35Z",
+      "url": "https://github.com/N5K-dev/fgc-open-scorebars/releases/tag/v3.4.6",
+      "source": "github"
+    },
+    {
+      "id": "fgc-open-scorebars-commit-bd8148d",
+      "projectId": "fgc-open-scorebars",
+      "projectIndex": "01",
+      "projectName": "FGC Open Scorebars",
+      "type": "commit",
+      "sha": "bd8148d",
+      "title": "Release v3.4.6: Minor fixes and improvements",
+      "summary": "",
+      "date": "2026-12-23T22:22:19Z",
+      "url": "https://github.com/N5K-dev/fgc-open-scorebars/commit/bd8148d33ae5e16a6c9667b90eed5268b43f7d9a",
+      "source": "github"
+    },
+    {
+      "id": "fgc-open-scorebars-rel-v3.4.5",
+      "projectId": "fgc-open-scorebars",
+      "projectIndex": "01",
+      "projectName": "FGC Open Scorebars",
+      "type": "release",
+      "tag": "v3.4.5",
+      "title": "v3.4.5 — VS History Pro Studio, Smart Pack Link, Bar Geometry & 4 New Avatar HUDs",
+      "summary": "🇬🇧 What's New in v3.4.5 VS History Pro Studio (?mode=history) & Autonomous VS Carousel: All 48 VS designs adapted across 12 unique structural archetypes, WYSIWYG drag/zoom, preview-only safe guides, and automatic OBS slide rotation. Smart Design ↔ Character Pack Linking: Selecting a game's Scoreb…",
+      "date": "2026-12-22T15:14:24Z",
+      "url": "https://github.com/N5K-dev/fgc-open-scorebars/releases/tag/v3.4.5",
+      "source": "github"
+    },
+    {
+      "id": "fgc-open-scorebars-commit-2684c5e",
+      "projectId": "fgc-open-scorebars",
+      "projectIndex": "01",
+      "projectName": "FGC Open Scorebars",
+      "type": "commit",
+      "sha": "2684c5e",
+      "title": "Release v3.4.5: VS History Pro Studio, VS Carousel, Smart Pack Link, Bar Geometry & 4 New Avatar HUDs",
+      "summary": "",
+      "date": "2026-12-22T15:14:14Z",
+      "url": "https://github.com/N5K-dev/fgc-open-scorebars/commit/2684c5e3cd37b4ebdfa154053adc9cc88ea1fc88",
+      "source": "github"
+    },
+    {
+      "id": "fgc-open-scorebars-rel-v3.4.1",
+      "projectId": "fgc-open-scorebars",
+      "projectIndex": "01",
+      "projectName": "FGC Open Scorebars",
+      "type": "release",
+      "tag": "v3.4.1",
+      "title": "v3.4.1 — Brackets Carousel, Flag ↔ Team Logo & 7 Full Languages",
+      "summary": "FGC Open Scorebars v3.4.1 Major broadcast & localization upgrade bringing the Autonomous Brackets Presentation Carousel, Live Flag ↔ Team/Sponsor Logo Alternation with framing controls, 7 Full Languages (adding European Portuguese — Português PT alongside English, Español, 日本語, Deutsch, Français, a…",
+      "date": "2026-12-21T13:10:11Z",
+      "url": "https://github.com/N5K-dev/fgc-open-scorebars/releases/tag/v3.4.1",
+      "source": "github"
+    },
+    {
+      "id": "fgc-open-scorebars-commit-485f850",
+      "projectId": "fgc-open-scorebars",
+      "projectIndex": "01",
+      "projectName": "FGC Open Scorebars",
+      "type": "commit",
+      "sha": "485f850",
+      "title": "Release v3.4.1: Brackets Carousel, Flag <-> Team Logo, 7 Full Languages (incl. PT-PT) & v3.1-v3.4 Upgrade",
+      "summary": "",
+      "date": "2026-12-21T13:09:57Z",
+      "url": "https://github.com/N5K-dev/fgc-open-scorebars/commit/485f8501d35bef616eb2f167e5ee317c435cb2a3",
+      "source": "github"
+    },
+    {
+      "id": "retro-controller-overlay-commit-57f695f",
+      "projectId": "retro-controller-overlay",
+      "projectIndex": "02",
+      "projectName": "Retro Controller Overlay",
+      "type": "commit",
+      "sha": "57f695f",
+      "title": "docs: display YouTube trailer video in README & move layouts GIF to Layout section",
+      "summary": "",
+      "date": "2026-11-20T15:41:26Z",
+      "url": "https://github.com/N5K-dev/RetroControllerOverlay/commit/57f695fb67314e9b22a2c510cbbea06e03ace63f",
+      "source": "github"
+    },
+    {
+      "id": "retro-controller-overlay-commit-6bc4b2b",
+      "projectId": "retro-controller-overlay",
+      "projectIndex": "02",
+      "projectName": "Retro Controller Overlay",
+      "type": "commit",
+      "sha": "6bc4b2b",
+      "title": "docs: link demo GIF to YouTube trailer",
+      "summary": "",
+      "date": "2026-11-20T15:38:21Z",
+      "url": "https://github.com/N5K-dev/RetroControllerOverlay/commit/6bc4b2b1eea4fce77391312a84cd98218ec451e8",
+      "source": "github"
+    },
+    {
+      "id": "retro-controller-overlay-commit-1295e50",
+      "projectId": "retro-controller-overlay",
+      "projectIndex": "02",
+      "projectName": "Retro Controller Overlay",
+      "type": "commit",
+      "sha": "1295e50",
+      "title": "feat: v4.7 modular studio, history studio, ES/EN i18n, real MP3 audio pack & reworked README",
+      "summary": "",
+      "date": "2026-11-20T15:26:23Z",
+      "url": "https://github.com/N5K-dev/RetroControllerOverlay/commit/1295e50dabcc76a2af56e56bdcb9af5e95833b67",
+      "source": "github"
+    },
+    {
+      "id": "retro-controller-overlay-commit-e0da84b",
+      "projectId": "retro-controller-overlay",
+      "projectIndex": "02",
+      "projectName": "Retro Controller Overlay",
+      "type": "commit",
+      "sha": "e0da84b",
+      "title": "feat: v3 visual/audio synth studio, Tekken 8 60FPS Just-Frame detector (250Hz), exact input history & socials footer",
+      "summary": "",
+      "date": "2026-11-19T14:52:04Z",
+      "url": "https://github.com/N5K-dev/RetroControllerOverlay/commit/e0da84ba9ffb873b61e3fe3ad90635fd5fc14048",
+      "source": "github"
+    },
+    {
+      "id": "retro-controller-overlay-commit-dbd18d1",
+      "projectId": "retro-controller-overlay",
+      "projectIndex": "02",
+      "projectName": "Retro Controller Overlay",
+      "type": "commit",
+      "sha": "dbd18d1",
+      "title": "fix: remove drawer shadow bleed when closed (checkpoint before customization overhaul)",
+      "summary": "",
+      "date": "2026-11-19T11:38:41Z",
+      "url": "https://github.com/N5K-dev/RetroControllerOverlay/commit/dbd18d19e0112a875108c779513a3e4e43f739f7",
+      "source": "github"
+    }
+  ]
+}

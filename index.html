@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NORDI5KE (N5K-dev) — Overlays &amp; Herramientas Open-Source para OBS</title>
+  <meta name="description" content="Galería oficial de Nordi5ke (N5K-dev): herramientas y overlays web 100% gratuitos, local-first y open-source para OBS Studio, torneos FGC y directos." />
+  <meta name="theme-color" content="#F5F3EE" id="metaThemeColor" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111110'/%3E%3Crect x='4' y='4' width='56' height='56' fill='none' stroke='%23CEFF1A' stroke-width='3'/%3E%3Ctext x='32' y='40' text-anchor='middle' fill='%23F5F3EE' font-family='monospace' font-weight='700' font-size='22'%3EN5K%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Subtle cinematic film grain overlay (pointer-events: none) -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#mainContent" data-i18n="a11y.skip">Saltar al catálogo</a>
+
+  <!-- FIXED EDITORIAL HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <div class="brand-cluster">
+        <a class="brand-link" href="https://github.com/N5K-dev" target="_blank" rel="noopener noreferrer" aria-label="Nordi5ke en GitHub (N5K-dev)">
+          <span class="brand-mark" aria-hidden="true">N5K</span>
+          <span class="brand-name">NORDI5KE</span>
+          <span class="brand-sep" aria-hidden="true">/</span>
+          <span class="brand-handle">N5K-dev</span>
+          <span class="brand-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <nav class="header-controls" aria-label="Controles de visualización">
+        <!-- View Switch -->
+        <div class="seg-control" role="group" aria-label="Vista del catálogo">
+          <button type="button" class="seg-btn is-active" id="btnViewGallery" data-view="gallery" aria-pressed="true" data-i18n="nav.gallery">GALERÍA</button>
+          <button type="button" class="seg-btn" id="btnViewIndex" data-view="index" aria-pressed="false" data-i18n="nav.index">ÍNDICE</button>
+        </div>
+
+        <!-- Theme Switch -->
+        <div class="seg-control" role="group" aria-label="Tema visual">
+          <button type="button" class="seg-btn is-active" id="btnThemePaper" data-theme-set="paper" aria-pressed="true">PAPER</button>
+          <button type="button" class="seg-btn" id="btnThemeInk" data-theme-set="ink" aria-pressed="false">INK</button>
+        </div>
+
+        <!-- Language Switch -->
+        <div class="seg-control" role="group" aria-label="Idioma">
+          <button type="button" class="seg-btn is-active" id="btnLangEs" data-lang-set="es" aria-pressed="true">ES</button>
+          <button type="button" class="seg-btn" id="btnLangEn" data-lang-set="en" aria-pressed="false">EN</button>
+        </div>
+
+        <!-- Discreet Utilities -->
+        <div class="header-utils">
+          <button type="button" class="util-btn" id="btnOpenChangelog" aria-haspopup="dialog">
+            <span class="util-dot" aria-hidden="true"></span>
+            <span data-i18n="nav.changelog">CHANGELOG</span>
+            <span class="util-count" id="changelogCountBadge">0</span>
+          </button>
+          <button type="button" class="util-btn util-btn--subtle" id="btnOpenVideoEditor" aria-haspopup="dialog" data-i18n="nav.editVideos">
+            Editar Videos
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="mainContent" class="page-shell">
+    <!-- HERO / EDITORIAL OPENING -->
+    <section class="hero" aria-labelledby="heroHeading">
+      <div class="hero-meta-bar">
+        <div class="hero-meta-left">
+          <span class="mono-tag mono-tag--acid" data-i18n="hero.badge">CATÁLOGO OPEN-SOURCE</span>
+          <span class="mono-sep" aria-hidden="true">·</span>
+          <span class="mono-muted" id="heroCountLabel">05 HERRAMIENTAS PARA OBS STUDIO</span>
+        </div>
+
+        <div class="sync-status-wrap">
+          <span class="sync-indicator" id="syncStatusText" aria-live="polite">SYNCED · —</span>
+          <button type="button" class="sync-refresh-btn" id="btnRefreshLive" title="Refrescar desde GitHub (caché 15 min)" aria-label="Refrescar métricas desde GitHub">
+            <span class="refresh-glyph" aria-hidden="true">↻</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-statement">
+          <h1 id="heroHeading" class="hero-title" data-i18n-html="hero.title">
+            Todo <em>gratis</em> para tu stream, sin cuotas ni complicaciones.
+          </h1>
+          <p class="hero-lead" data-i18n="hero.lead">
+            Overlays y herramientas pensadas para creadores de contenido, streamers y organizadores de torneos que quieren darle a su directo un aspecto profesional en OBS Studio sin gastar un euro.
+          </p>
+        </div>
+
+        <aside class="hero-ledger" aria-label="Resumen en vivo del catálogo">
+          <div class="ledger-row">
+            <span class="ledger-label" data-i18n="ledger.flagship">BUQUE INSIGNIA</span>
+            <span class="ledger-val" id="ledgerFlagship">FGC Open Scorebars · v3.1.5</span>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-label" data-i18n="ledger.repos">REPOS EN GITHUB</span>
+            <span class="ledger-val" id="ledgerRepos">2 LIVE / 3 LOCAL</span>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-label" data-i18n="ledger.stars">ESTRELLAS GITHUB</span>
+            <span class="ledger-val" id="ledgerStars">★ —</span>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-label" data-i18n="ledger.price">COSTE &amp; ACCESO</span>
+            <span class="ledger-val ledger-val--pop" data-i18n="ledger.priceVal">100% GRATIS · SIN CUENTAS</span>
+          </div>
+        </aside>
+      </div>
+
+      <div class="hero-foot-strip">
+        <div class="hero-principles">
+          <span data-i18n="strip.p1">01 / Gratis para siempre</span>
+          <span data-i18n="strip.p2">02 / Ligero para tu PC</span>
+          <span data-i18n="strip.p3">03 / Listo para OBS Studio</span>
+        </div>
+        <div class="hero-quick-links">
+          <a href="#catalogSection" class="text-link" data-i18n="hero.jumpCatalog">Explorar catálogo ↓</a>
+          <a href="#philosophySection" class="text-link" data-i18n="hero.jumpAbout">Filosofía ↓</a>
+          <a href="https://github.com/N5K-dev" target="_blank" rel="noopener noreferrer" class="text-link">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATALOG SECTION (GALLERY + INDEX VIEWS) -->
+    <section class="catalog-section" id="catalogSection" aria-label="Catálogo de proyectos">
+      <div class="section-bar">
+        <div class="section-bar-left">
+          <span class="section-index">01—05</span>
+          <h2 class="section-label" id="catalogViewHeading" data-i18n="catalog.galleryTitle">GALERÍA EDITORIAL</h2>
+        </div>
+        <div class="section-bar-right">
+          <span class="mono-muted" id="catalogHint" data-i18n="catalog.galleryHint">Haz clic en cualquier escenario para abrir el visor cinema</span>
+        </div>
+      </div>
+
+      <!-- GALLERY VIEW -->
+      <div class="gallery-view" id="galleryView" role="region" aria-label="Vista galería"></div>
+
+      <!-- INDEX VIEW (SWISS TABLE) -->
+      <div class="index-view is-hidden" id="indexView" role="region" aria-label="Vista índice">
+        <div class="index-table-wrap">
+          <table class="swiss-table">
+            <thead>
+              <tr>
+                <th scope="col" class="col-idx">#</th>
+                <th scope="col" class="col-name" data-i18n="table.project">PROYECTO</th>
+                <th scope="col" class="col-cat" data-i18n="table.category">CATEGORÍA</th>
+                <th scope="col" class="col-ver" data-i18n="table.version">VERSIÓN</th>
+                <th scope="col" class="col-push" data-i18n="table.push">ÚLTIMO PUSH</th>
+                <th scope="col" class="col-lic" data-i18n="table.license">LICENCIA</th>
+                <th scope="col" class="col-status" data-i18n="table.status">ESTADO</th>
+                <th scope="col" class="col-gh">GITHUB</th>
+              </tr>
+            </thead>
+            <tbody id="indexTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDITORIAL PHILOSOPHY / ABOUT NORDI5KE -->
+    <section class="philosophy-section" id="philosophySection" aria-labelledby="philosophyHeading">
+      <div class="section-bar">
+        <div class="section-bar-left">
+          <span class="section-index">INFO</span>
+          <h2 class="section-label" data-i18n="about.kicker">SOBRE NORDI5KE · FILOSOFÍA</h2>
+        </div>
+        <div class="section-bar-right">
+          <span class="mono-muted">N5K-DEV · MANIFIESTO</span>
+        </div>
+      </div>
+
+      <div class="philosophy-grid">
+        <div class="philosophy-lead-col">
+          <h3 id="philosophyHeading" class="philosophy-title" data-i18n-html="about.headline">
+            Herramientas honestas para que cualquier directo luzca <em>profesional</em>.
+          </h3>
+
+          <ul class="pillars-grid" aria-label="Principios del proyecto">
+            <li class="pillar-item">
+              <span class="pillar-num">01</span>
+              <strong data-i18n="about.p1Title">100% Gratis</strong>
+              <p data-i18n="about.p1Body">Sin versiones «Pro» capadas, sin suscripciones mensuales ni marcas de agua escondidas.</p>
+            </li>
+            <li class="pillar-item">
+              <span class="pillar-num">02</span>
+              <strong data-i18n="about.p2Title">En tu propio PC</strong>
+              <p data-i18n="about.p2Body">Todo funciona en tu ordenador y en tu navegador. Tus ajustes y escenas son siempre tuyos, sin depender de servidores externos.</p>
+            </li>
+            <li class="pillar-item">
+              <span class="pillar-num">03</span>
+              <strong data-i18n="about.p3Title">Código abierto</strong>
+              <p data-i18n="about.p3Body">Cualquiera puede ver cómo está hecho, adaptarlo a su canal o aportar ideas para mejorarlo.</p>
+            </li>
+            <li class="pillar-item">
+              <span class="pillar-num">04</span>
+              <strong data-i18n="about.p4Title">Ultra ligero</strong>
+              <p data-i18n="about.p4Body">Pensado para consumir casi nada y no quitarte ni un solo FPS mientras juegas o emites en OBS Studio.</p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="philosophy-copy-col">
+          <p class="editorial-para" data-i18n="about.body1">
+            Soy Nordi5ke (N5K-dev). Hago overlays y herramientas gratuitas pensadas para streamers, creadores de contenido y organizadores de torneos locales —sobre todo de juegos de lucha— que quieren que su directo se vea cuidado y con personalidad, sin tener que pagar mensualidades ni instalar programas pesados.
+          </p>
+          <p class="editorial-para" data-i18n="about.body2">
+            La idea detrás de cada proyecto es sencilla: que puedas abrirlo en segundos, añadirlo a OBS Studio sin dolores de cabeza y personalizarlo a tu estilo. Si una de estas herramientas te ayuda a mejorar tu canal o tu torneo de fin de semana, misión cumplida.
+          </p>
+
+          <div class="about-links">
+            <a class="pill-link" href="https://github.com/N5K-dev" target="_blank" rel="noopener noreferrer">GitHub · N5K-dev ↗</a>
+            <a class="pill-link" href="https://x.com/Nordi5ke" target="_blank" rel="noopener noreferrer">X · @Nordi5ke ↗</a>
+            <a class="pill-link" href="https://www.twitch.tv/nordi5ke" target="_blank" rel="noopener noreferrer">Twitch ↗</a>
+            <a class="pill-link" href="https://www.youtube.com/@nordi5ke" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+            <a class="pill-link pill-link--soft" href="https://ko-fi.com/nordi5ke" target="_blank" rel="noopener noreferrer" data-i18n="about.kofi">Ko-fi (Opcional) ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- EDITORIAL FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <span class="footer-brand">NORDI5KE / N5K-DEV</span>
+        <span class="mono-sep" aria-hidden="true">·</span>
+        <span class="mono-muted" data-i18n="footer.note">Herramientas gratuitas y abiertas para OBS Studio · Actualizado desde GitHub</span>
+      </div>
+      <div class="footer-right">
+        <button type="button" class="footer-action" id="btnFooterChangelog" data-i18n="nav.changelog">CHANGELOG</button>
+        <span class="mono-sep" aria-hidden="true">/</span>
+        <button type="button" class="footer-action" id="btnFooterEditor" data-i18n="nav.editVideos">Editar Videos</button>
+        <span class="mono-sep" aria-hidden="true">/</span>
+        <a class="footer-action" href="https://github.com/N5K-dev" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING CURSOR PREVIEW CARD (DESKTOP INDEX VIEW ONLY) -->
+  <div class="cursor-preview" id="cursorPreview" aria-hidden="true">
+    <div class="cursor-preview-stage" id="cursorPreviewStage"></div>
+    <div class="cursor-preview-meta">
+      <span class="cursor-preview-idx" id="cursorPreviewIdx">01</span>
+      <span class="cursor-preview-name" id="cursorPreviewName">FGC Open Scorebars</span>
+      <span class="cursor-preview-ver" id="cursorPreviewVer">v3.1.5</span>
+    </div>
+  </div>
+
+  <!-- CINEMA VIDEO / DEMO LIGHTBOX -->
+  <div class="modal-backdrop is-hidden" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-shell">
+      <div class="lightbox-topbar">
+        <div class="lightbox-id">
+          <span class="mono-tag mono-tag--acid" id="lightboxIndex">01</span>
+          <h2 id="lightboxTitle" class="lightbox-title">Proyecto</h2>
+          <span class="lightbox-former" id="lightboxFormer"></span>
+        </div>
+        <div class="lightbox-nav">
+          <button type="button" class="lb-icon-btn" id="btnLbPrev" aria-label="Proyecto anterior" title="Anterior (←)">←</button>
+          <span class="lb-counter" id="lbCounter">1 / 5</span>
+          <button type="button" class="lb-icon-btn" id="btnLbNext" aria-label="Proyecto siguiente" title="Siguiente (→)">→</button>
+          <button type="button" class="lb-close-btn" id="btnLbClose" aria-label="Cerrar visor" title="Cerrar (Esc)">ESC ✕</button>
+        </div>
+      </div>
+
+      <div class="lightbox-stage-wrap">
+        <div class="lightbox-stage" id="lightboxStage"></div>
+        <div class="lb-slide-bar">
+          <div class="lb-slide-caption-wrap">
+            <span class="mono-tag mono-tag--acid" id="lbSlideTag">CAPTURA</span>
+            <span class="lb-slide-caption" id="lbSlideCaption"></span>
+          </div>
+          <div class="lb-slide-controls">
+            <button type="button" class="lb-icon-btn" id="btnLbSlidePrev" aria-label="Captura anterior" title="Captura anterior (←)">‹</button>
+            <span class="lb-counter" id="lbSlideCounter">1 / 1</span>
+            <button type="button" class="lb-icon-btn" id="btnLbSlideNext" aria-label="Siguiente captura" title="Siguiente captura (→)">›</button>
+          </div>
+        </div>
+        <div class="lb-filmstrip" id="lbFilmstrip" role="listbox" aria-label="Capturas reales del proyecto"></div>
+      </div>
+
+      <div class="lightbox-body">
+        <div class="lightbox-info">
+          <div class="lightbox-pills" id="lightboxMetrics"></div>
+          <p class="lightbox-desc" id="lightboxDesc"></p>
+          <ul class="lightbox-highlights" id="lightboxHighlights"></ul>
+        </div>
+        <aside class="lightbox-sidebar">
+          <div class="lb-release-box" id="lightboxReleaseBox"></div>
+          <div class="lb-actions" id="lightboxActions"></div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHANGELOG / LIVE ACTIVITY DRAWER -->
+  <div class="drawer-backdrop is-hidden" id="changelogDrawer" role="dialog" aria-modal="true" aria-labelledby="changelogTitle">
+    <aside class="drawer-panel drawer-panel--wide">
+      <div class="drawer-head">
+        <div>
+          <span class="mono-tag" data-i18n="changelog.kicker">FEED EN VIVO · GITHUB</span>
+          <h2 id="changelogTitle" class="drawer-title" data-i18n="changelog.title">Historial de Actualizaciones</h2>
+        </div>
+        <button type="button" class="drawer-close" id="btnCloseChangelog" aria-label="Cerrar changelog">✕</button>
+      </div>
+
+      <div class="drawer-filter-bar" id="changelogFilters" role="tablist" aria-label="Filtrar por proyecto"></div>
+
+      <div class="drawer-content">
+        <div class="changelog-list" id="changelogList"></div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- VIDEO & CONFIG EDITOR DRAWER -->
+  <div class="drawer-backdrop is-hidden" id="videoEditorDrawer" role="dialog" aria-modal="true" aria-labelledby="editorTitle">
+    <aside class="drawer-panel drawer-panel--wide">
+      <div class="drawer-head">
+        <div>
+          <span class="mono-tag mono-tag--blue" data-i18n="editor.kicker">CONFIGURADOR LOCAL · ZERO BACKEND</span>
+          <h2 id="editorTitle" class="drawer-title" data-i18n="editor.title">Editar Videos &amp; Enlaces</h2>
+        </div>
+        <button type="button" class="drawer-close" id="btnCloseEditor" aria-label="Cerrar editor">✕</button>
+      </div>
+
+      <div class="editor-intro">
+        <p data-i18n="editor.intro">
+          Pega enlaces de YouTube, MP4/WebM o prueba vídeos locales desde tu PC (sin subir nada). Guarda tus cambios en este navegador o exporta el JSON listo para pegar en <code>data/projects.config.json</code>.
+        </p>
+        <div class="editor-toolbar">
+          <button type="button" class="btn-solid" id="btnEditorSave" data-i18n="editor.save">Guardar cambios</button>
+          <button type="button" class="btn-outline" id="btnEditorExport" data-i18n="editor.export">Exportar JSON</button>
+          <button type="button" class="btn-outline btn-danger-outline" id="btnEditorReset" data-confirm-step="0" data-i18n="editor.reset">Resetear valores</button>
+        </div>
+        <div class="editor-feedback" id="editorFeedback" role="status" aria-live="polite"></div>
+      </div>
+
+      <div class="drawer-content">
+        <div class="editor-items" id="editorItems"></div>
+
+        <div class="editor-export-box is-hidden" id="editorExportBox">
+          <div class="editor-export-head">
+            <span class="mono-tag" data-i18n="editor.exportReady">JSON LISTO PARA data/projects.config.json</span>
+            <div class="editor-export-btns">
+              <button type="button" class="btn-mini" id="btnCopyExportJson" data-i18n="editor.copy">Copiar</button>
+              <button type="button" class="btn-mini" id="btnDownloadExportJson" data-i18n="editor.download">Descargar .json</button>
+            </div>
+          </div>
+          <textarea id="editorExportTextarea" class="editor-json-output" rows="10" readonly aria-label="JSON exportado"></textarea>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Safe offline/file:// fallback snapshot generated by scripts/sync-portfolio.mjs -->
+  <script src="./data/portfolio-fallback.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
