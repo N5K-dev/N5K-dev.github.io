@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T01:34:02.132Z",
+  "generatedAt": "2026-12-31T12:16:40.123Z",
   "site": {
     "brand": "NORDI5KE",
     "handle": "N5K-dev",
@@ -38,6 +38,7 @@
       "status": "live",
       "metricsParser": "fgc-open-scorebars",
       "accent": "#CEFF1A",
+      "liveAppUrl": "",
       "videoUrl": "",
       "suggestedVideoUrl": "",
       "media": [
@@ -274,7 +275,7 @@
             {
               "name": "FGC-Open-Scorebars-v3.4.8.zip",
               "size": 25224799,
-              "downloads": 1,
+              "downloads": 3,
               "url": "https://github.com/N5K-dev/fgc-open-scorebars/releases/download/v3.4.8/FGC-Open-Scorebars-v3.4.8.zip"
             }
           ]
@@ -291,7 +292,7 @@
               {
                 "name": "FGC-Open-Scorebars-v3.4.8.zip",
                 "size": 25224799,
-                "downloads": 1,
+                "downloads": 3,
                 "url": "https://github.com/N5K-dev/fgc-open-scorebars/releases/download/v3.4.8/FGC-Open-Scorebars-v3.4.8.zip"
               }
             ]
@@ -445,6 +446,7 @@
       "status": "live",
       "metricsParser": "retro-controller",
       "accent": "#2040FF",
+      "liveAppUrl": "https://n5k-dev.github.io/RetroControllerOverlay/",
       "videoUrl": "",
       "suggestedVideoUrl": "https://youtu.be/T_o_bFc3MkY",
       "media": [
@@ -616,7 +618,7 @@
             {
               "name": "RetroControllerOverlay-v4.7.zip",
               "size": 134860,
-              "downloads": 0,
+              "downloads": 1,
               "url": "https://github.com/N5K-dev/RetroControllerOverlay/releases/download/v4.7/RetroControllerOverlay-v4.7.zip"
             }
           ]
@@ -633,7 +635,7 @@
               {
                 "name": "RetroControllerOverlay-v4.7.zip",
                 "size": 134860,
-                "downloads": 0,
+                "downloads": 1,
                 "url": "https://github.com/N5K-dev/RetroControllerOverlay/releases/download/v4.7/RetroControllerOverlay-v4.7.zip"
               }
             ]
@@ -699,6 +701,7 @@
       "status": "live",
       "metricsParser": "generic-readme",
       "accent": "#2040FF",
+      "liveAppUrl": "https://n5k-dev.github.io/polypad-3d/",
       "videoUrl": "",
       "suggestedVideoUrl": "",
       "media": [
@@ -941,6 +944,7 @@
       "status": "live",
       "metricsParser": "generic-readme",
       "accent": "#CEFF1A",
+      "liveAppUrl": "https://n5k-dev.github.io/standby-studio/",
       "videoUrl": "",
       "suggestedVideoUrl": "",
       "media": [
@@ -1138,6 +1142,7 @@
       "status": "live",
       "metricsParser": "generic-readme",
       "accent": "#FF3B24",
+      "liveAppUrl": "https://n5k-dev.github.io/keyradar/",
       "videoUrl": "",
       "suggestedVideoUrl": "",
       "media": [

@@ -29,6 +29,7 @@
       "status": "live",
       "metricsParser": "fgc-open-scorebars",
       "accent": "#CEFF1A",
+      "liveAppUrl": "",
       "videoUrl": "",
       "suggestedVideoUrl": "",
       "media": [
@@ -240,6 +241,7 @@
       "status": "live",
       "metricsParser": "retro-controller",
       "accent": "#2040FF",
+      "liveAppUrl": "https://n5k-dev.github.io/RetroControllerOverlay/",
       "videoUrl": "",
       "suggestedVideoUrl": "https://youtu.be/T_o_bFc3MkY",
       "media": [
@@ -394,6 +396,7 @@
       "status": "live",
       "metricsParser": "generic-readme",
       "accent": "#2040FF",
+      "liveAppUrl": "https://n5k-dev.github.io/polypad-3d/",
       "videoUrl": "",
       "suggestedVideoUrl": "",
       "media": [
@@ -536,6 +539,7 @@
       "status": "live",
       "metricsParser": "generic-readme",
       "accent": "#CEFF1A",
+      "liveAppUrl": "https://n5k-dev.github.io/standby-studio/",
       "videoUrl": "",
       "suggestedVideoUrl": "",
       "media": [
@@ -678,6 +682,7 @@
       "status": "live",
       "metricsParser": "generic-readme",
       "accent": "#FF3B24",
+      "liveAppUrl": "https://n5k-dev.github.io/keyradar/",
       "videoUrl": "",
       "suggestedVideoUrl": "",
       "media": [

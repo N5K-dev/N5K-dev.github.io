@@ -51,7 +51,7 @@
       'table.category': 'CATEGORÍA',
       'table.version': 'VERSIÓN',
       'table.push': 'ÚLTIMO PUSH',
-      'table.license': 'LICENCIA',
+      'table.webapp': 'APP WEB',
       'table.status': 'ESTADO',
       'about.kicker': 'SOBRE MÍ · NORDI5KE (N5K-DEV)',
       'about.headline': 'Llevo años en <em>Twitch</em> mejorando mi directo, y ahora quiero compartirlo contigo.',
@@ -64,11 +64,13 @@
       'about.p4Title': 'Ultra ligero',
       'about.p4Body': 'Pensado para consumir casi nada y no quitarte ni un solo FPS mientras juegas o emites en OBS Studio.',
       'about.body1':
-        'Soy Nordi5ke, creador de contenido y streamer en Twitch. Llevo años encendiendo directo, probando cosas nuevas y mejorando poco a poco mi stream para que se vea más cuidado, más personal y con mejor acabado —especialmente alrededor de los juegos de lucha y los torneos de la comunidad.',
+        'Soy Nordi5ke, streamer en Twitch y creador de contenido. Llevo años encendiendo directo, probando ideas nuevas y puliendo poco a poco mi stream para darle un toque único, personal y con un acabado realmente profesional.',
       'about.body2':
-        'Ahora que tengo algo más de tiempo, quería devolver un poco de todo lo que he ido aprendiendo y compartiendo horas: crear overlays, marcadores y herramientas prácticas para cualquier persona que quiera darle un salto de calidad a su directo sin tener que pelearse con programas pesados ni pagar suscripciones.',
+        'Con el tiempo me di cuenta de que disfruto tanto haciendo directo como desarrollando cosas que queden guays en pantalla. Ahora que tengo algo más de margen, quería compartir ese trabajo con cualquier persona que haga stream y quiera mejorar su emisión —ya sea con un mando 3D, un teclado con radar o una pantalla de inicio cuidada— sin tener que pagar mensualidades ni complicarse la vida.',
       'about.body3':
-        'Todo lo que ves en esta web lo hago de forma 100% gratuita y bajo licencia abierta GNU GPL v3.0 para que cualquiera pueda usarlo libremente en su canal o en sus torneos. Si alguna herramienta te sirve y te apetece echarme una mano para seguir creando cosas así, apoyar con una suscripción o cualquier donación en Ko-fi es totalmente bienvenido —y si no, con que te ayude en tu stream ya merece muchísimo la pena.',
+        'De esa misma idea nació también mi proyecto más grande hasta la fecha: FGC Open Scorebars. Llevaba tiempo viendo a creadores y organizadores de torneos de juegos de lucha apañándoselas con overlays que dejaban bastante que desear, y quise echar una mano creando una herramienta completa y gratuita que va mucho más allá de un marcador —con pantallas VS, brackets en directo, generador de Top 8 y todo lo necesario para montar una emisión de nivel.',
+      'about.body4':
+        'Todo lo que ves aquí lo hago de forma 100% gratuita y bajo licencia abierta GNU GPL v3.0. Si alguna de estas herramientas te ha servido y te apetece ayudarme a seguir dedicando tiempo a crear cosas nuevas, una suscripción o cualquier donación en Ko-fi es totalmente bienvenida —y si no, con verla en directo ayudando a tu stream ya merece muchísimo la pena.',
       'about.kofiKicker': 'APOYO OPCIONAL · KO-FI',
       'about.kofiTitle': '¿Te ha servido para tu stream?',
       'about.kofiText':
@@ -98,6 +100,9 @@
       statusLocal: 'LOCAL · PRÓXIMAMENTE',
       formerPrefix: 'antes:',
       openBtn: 'Abrir galería',
+      openWebApp: 'Abrir app web ↗',
+      openWebShort: 'Abrir app ↗',
+      desktopAppLabel: 'App local PC',
       downloadGh: 'Descargar en GitHub ↗',
       comingSoonBtn: 'En preparación · Local',
       changesBtn: 'Ver cambios',
@@ -178,7 +183,7 @@
       'table.category': 'CATEGORY',
       'table.version': 'VERSION',
       'table.push': 'LAST PUSH',
-      'table.license': 'LICENSE',
+      'table.webapp': 'WEB APP',
       'table.status': 'STATUS',
       'about.kicker': 'ABOUT ME · NORDI5KE (N5K-DEV)',
       'about.headline': 'Years on <em>Twitch</em> improving my stream — now shared freely with you.',
@@ -191,11 +196,13 @@
       'about.p4Title': 'Featherlight',
       'about.p4Body': 'Designed to barely use any resources so it never steals FPS while you play or stream in OBS Studio.',
       'about.body1':
-        'I am Nordi5ke, a content creator and Twitch streamer. For years I have been going live, trying new ideas, and gradually improving my stream so it looks cleaner, sharper, and more personal — especially around fighting games and community tournaments.',
+        'I am Nordi5ke, a Twitch streamer and content creator. For years I have been going live, experimenting with new ideas, and gradually refining my stream to give it a unique, personal look that feels genuinely polished.',
       'about.body2':
-        'Now that I have a bit more free time, I wanted to share some of what I have learned along the way: building overlays, scorebars, and practical tools for anyone who wants to upgrade their broadcast without fighting heavy software or paying monthly fees.',
+        'Along the way I realized I enjoy building cool things for streams just as much as going live. Now that I have a bit more time, I wanted to share that work with anyone who streams and wants to level up their setup — whether it is a 3D controller, a keyboard & mouse radar, or a clean starting-soon screen — without monthly fees or complicated tools.',
       'about.body3':
-        'Everything here is 100% free and open-source under GNU GPL v3.0 so you can use it freely on your channel or events. If something here helped your stream and you would like to help me keep building tools like these, a Ko-fi membership or any one-time tip is always warmly welcomed — and if not, just seeing it help your stream is already awesome.',
+        'That same mindset is what led to my biggest project so far: FGC Open Scorebars. After seeing so many fighting game creators and local tournament organizers stuck with rough overlays, I wanted to help by building a free, all-in-one broadcast suite that goes way beyond scorebars — including VS Splash screens, live brackets, a Top 8 generator, and more.',
+      'about.body4':
+        'Everything here is 100% free and open-source under GNU GPL v3.0. If any of these tools helped your stream and you would like to support me in building more, a Ko-fi membership or any tip is always warmly welcomed — and if not, just seeing it live on your stream is already awesome.',
       'about.kofiKicker': 'OPTIONAL SUPPORT · KO-FI',
       'about.kofiTitle': 'Did this help your stream?',
       'about.kofiText':
@@ -225,6 +232,9 @@
       statusLocal: 'LOCAL · COMING SOON',
       formerPrefix: 'formerly:',
       openBtn: 'Open gallery',
+      openWebApp: 'Open web app ↗',
+      openWebShort: 'Launch ↗',
+      desktopAppLabel: 'Local PC app',
       downloadGh: 'Download on GitHub ↗',
       comingSoonBtn: 'Local build · Soon',
       changesBtn: 'Changelog',
@@ -785,9 +795,7 @@
       const metaChips = [];
       if (live.version) metaChips.push(`<span class="meta-chip meta-chip--ver"><strong>${escapeHtml(live.version)}</strong></span>`);
       if (live.pushedAt) metaChips.push(`<span class="meta-chip">${escapeHtml(t('updatedLabel'))} <strong>${escapeHtml(formatShortDate(live.pushedAt))}</strong></span>`);
-      if (live.lastCommit?.sha) metaChips.push(`<span class="meta-chip">${escapeHtml(t('commitLabel'))} <strong>${escapeHtml(live.lastCommit.sha)}</strong></span>`);
-      if (typeof live.stars === 'number') metaChips.push(`<span class="meta-chip">★ <strong>${escapeHtml(live.stars)}</strong></span>`);
-      if (live.license) metaChips.push(`<span class="meta-chip">${escapeHtml(t('licenseLabel'))} <strong>${escapeHtml(live.license)}</strong></span>`);
+      if (typeof live.stars === 'number' && live.stars > 0) metaChips.push(`<span class="meta-chip">★ <strong>${escapeHtml(live.stars)}</strong></span>`);
 
       const metricsHtml = (live.metrics || [])
         .map(
@@ -798,6 +806,11 @@
           </span>`
         )
         .join('');
+
+      const liveAppHref = safeHttpUrl(p.liveAppUrl);
+      const webAppBtnHtml = liveAppHref
+        ? `<a class="btn-solid" href="${escapeHtml(liveAppHref)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t('openWebApp'))}</a>`
+        : '';
 
       const downloadBtnHtml = isLive
         ? `<a class="btn-outline" href="${escapeHtml(p.effectiveDownloadUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t('downloadGh'))}</a>`
@@ -859,7 +872,8 @@
           ${metricsHtml ? `<div class="metrics-pills">${metricsHtml}</div>` : ''}
 
           <div class="project-actions">
-            <button type="button" class="btn-solid" data-open-lightbox="${idx}">${escapeHtml(t('openBtn'))} (${slides.length})</button>
+            ${webAppBtnHtml}
+            <button type="button" class="${webAppBtnHtml ? 'btn-outline' : 'btn-solid'}" data-open-lightbox="${idx}">${escapeHtml(t('openBtn'))} (${slides.length})</button>
             ${downloadBtnHtml}
             <button type="button" class="btn-ghost" data-open-changelog="${escapeHtml(p.id)}">${escapeHtml(t('changesBtn'))}</button>
           </div>
@@ -890,6 +904,11 @@
       tr.setAttribute('data-project-id', p.id);
       tr.tabIndex = 0;
 
+      const liveAppHref = safeHttpUrl(p.liveAppUrl);
+      const webAppCell = liveAppHref
+        ? `<a class="td-gh-link" href="${escapeHtml(liveAppHref)}" target="_blank" rel="noopener noreferrer" data-stop-row>${escapeHtml(t('openWebShort'))}</a>`
+        : `<span class="mono-muted">${escapeHtml(t('desktopAppLabel'))}</span>`;
+
       const ghCell = isLive
         ? `<a class="td-gh-link" href="${escapeHtml(p.effectiveHtmlUrl)}" target="_blank" rel="noopener noreferrer" data-stop-row>${escapeHtml(t('openGh'))}</a>`
         : `<span class="mono-muted">${escapeHtml(t('githubPending'))}</span>`;
@@ -906,7 +925,7 @@
         <td class="td-mono">${escapeHtml(pickLoc(p.category))}</td>
         <td class="td-mono"><strong>${escapeHtml(live.version || '—')}</strong></td>
         <td class="td-mono">${escapeHtml(live.pushedAt ? formatShortDate(live.pushedAt) : t('localNoPush'))}</td>
-        <td class="td-mono">${escapeHtml(live.license || '—')}</td>
+        <td>${webAppCell}</td>
         <td>
           <span class="status-pill ${isLive ? 'status-pill--live' : 'status-pill--local'}">${escapeHtml(isLive ? 'LIVE' : 'LOCAL')}</span>
         </td>
@@ -1138,8 +1157,7 @@
     // Metrics & live meta
     const pills = [];
     if (live.version) pills.push({ val: live.version, lbl: 'VER' });
-    if (typeof live.stars === 'number') pills.push({ val: `★ ${live.stars}`, lbl: 'STARS' });
-    if (live.license) pills.push({ val: live.license, lbl: 'LIC' });
+    if (typeof live.stars === 'number' && live.stars > 0) pills.push({ val: `★ ${live.stars}`, lbl: 'STARS' });
     (live.metrics || []).forEach((m) => {
       pills.push({ val: formatMetricValue(m.value, m.suffix), lbl: pickLoc(m.label) });
     });
@@ -1177,9 +1195,15 @@
 
     // Sidebar actions
     const actionsHtml = [];
+    const liveAppHref = safeHttpUrl(p.liveAppUrl);
+    if (liveAppHref) {
+      actionsHtml.push(
+        `<a class="btn-solid" href="${escapeHtml(liveAppHref)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t('openWebApp'))}</a>`
+      );
+    }
     if (isLive) {
       actionsHtml.push(
-        `<a class="btn-solid" href="${escapeHtml(p.effectiveDownloadUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t('downloadGh'))}</a>`
+        `<a class="${liveAppHref ? 'btn-outline' : 'btn-solid'}" href="${escapeHtml(p.effectiveDownloadUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t('downloadGh'))}</a>`
       );
     } else {
       actionsHtml.push(
